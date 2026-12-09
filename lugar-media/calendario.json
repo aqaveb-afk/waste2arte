@@ -592,27 +592,11 @@
   "story1_url": "https://waste2arte.netlify.app/lugar-media/2026-12-07-story1.mp4",
   "legenda_post1": {
    "casasdailha.portocovo": "O dia acaba sempre da mesma maneira, e nunca é igual.\n\nAs oliveiras ficam em silhueta, o céu acende-se por cima do lago e por uns minutos ninguém fala.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PorDoSol"
-  },
-  "reel_url": "https://waste2arte.netlify.app/lugar-media/2026-12-07-reel.mp4",
-  "titulo_reel": "Vizinhos",
-  "legenda_reel": {
-   "casasdailha.portocovo": "Há vizinhos que não têm pressa.\n\nAs mães e as crias ao sol da manhã, o campo aberto e o tempo a passar ao ritmo deles. O campo também é uma forma de estar.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #Campo #VidaNoCampo"
-  },
-  "post2_url": "https://waste2arte.netlify.app/lugar-media/2026-12-07-post2.jpg",
-  "story2_url": "https://waste2arte.netlify.app/lugar-media/2026-12-07-story2.mp4",
-  "legenda_post2": {
-   "casasdailha.portocovo": "Paredes de pedra que olham o mar há mais de quatrocentos anos.\n\nO Forte do Pessegueiro, a 5 minutos das Casas da Ilha. Vale a visita ao fim da tarde, quando o vento acalma.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #ForteDoPessegueiro #IlhaDoPessegueiro"
   }
  },
  {
   "data": "2026-12-08",
-  "serie": "Laboratório",
-  "cm": "Antes de ser casa, foi um olhar",
-  "cm_url": "https://waste2arte.netlify.app/lugar-media/2026-12-08-cm.mp4",
-  "cm_capa_url": "https://waste2arte.netlify.app/lugar-media/2026-12-08-cm-capa.jpg",
-  "legenda_cm": {
-   "casasdailha.portocovo": "Antes de ser casa, foi um olhar.\n\nA Casa Marginal é desenhada pela arquiteta Rita Bergano, com mais de vinte anos de trabalho no litoral alentejano. Tem as linhas simples das casas da região: telhado de duas águas, chaminé e sombra à porta.\n\nÉ uma casa modular com projeto de arquitetura, pensada ao pormenor: cada parede nasce para proteger e cada janela para enquadrar.\n\nCasas Modulares com Assinatura\nBrevemente nas #casasdailha\n\nImagens do projeto · 3/8\nVê o projeto em https://casamarginal-arqritabergano.netlify.app\n\n@alentejomodular · @casasdailha.portocovo · @lugardeportocovo\n\n#CasaMarginal #AlentejoModular #CasasModulares #CasasModularesComAssinatura #CasasDeMadeira #Arquitetura #PortoCovo #AlentejoLitoral #LugarDePortoCovo #LaboratorioAI"
-  }
+  "serie": "Laboratório"
  },
  {
   "data": "2026-12-09",
@@ -630,6 +614,12 @@
   "story2_url": "https://waste2arte.netlify.app/lugar-media/2026-12-09-story2.mp4",
   "legenda_post2": {
    "casasdailha.portocovo": "Um caminho de madeira, lavanda dos dois lados e as oliveiras de sempre.\n\nO jardim das Casas da Ilha está a crescer devagar, como deve ser.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #Jardim #Regeneração"
+  },
+  "cm": "Antes de ser casa, foi um olhar",
+  "cm_url": "https://waste2arte.netlify.app/lugar-media/2026-12-08-cm.mp4",
+  "cm_capa_url": "https://waste2arte.netlify.app/lugar-media/2026-12-08-cm-capa.jpg",
+  "legenda_cm": {
+   "casasdailha.portocovo": "Antes de ser casa, foi um olhar.\n\nA Casa Marginal é desenhada pela arquiteta Rita Bergano, com mais de vinte anos de trabalho no litoral alentejano. Tem as linhas simples das casas da região: telhado de duas águas, chaminé e sombra à porta.\n\nÉ uma casa modular com projeto de arquitetura, pensada ao pormenor: cada parede nasce para proteger e cada janela para enquadrar.\n\nCasas Modulares com Assinatura\nBrevemente nas #casasdailha\n\nImagens do projeto · 3/8\nVê o projeto em https://casamarginal-arqritabergano.netlify.app\n\n@alentejomodular · @casasdailha.portocovo · @lugardeportocovo\n\n#CasaMarginal #AlentejoModular #CasasModulares #CasasModularesComAssinatura #CasasDeMadeira #Arquitetura #PortoCovo #AlentejoLitoral #LugarDePortoCovo #LaboratorioAI"
   }
  },
  {
@@ -797,6 +787,19 @@
   "story2_url": "https://waste2arte.netlify.app/lugar-media/2026-12-15-story2.mp4",
   "legenda_post2": {
    "casasdailha.portocovo": "Depois da chuva, o caminho fica assim: poças a brilhar, erva muito verde e uma vizinha a ver quem passa.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #Campo"
+  }
+ },
+ {
+  "data": "2026-12-20",
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2026-12-07-reel.mp4",
+  "titulo_reel": "Vizinhos",
+  "legenda_reel": {
+   "casasdailha.portocovo": "Há vizinhos que não têm pressa.\n\nAs mães e as crias ao sol da manhã, o campo aberto e o tempo a passar ao ritmo deles. O campo também é uma forma de estar.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #Campo #VidaNoCampo"
+  },
+  "post2_url": "https://waste2arte.netlify.app/lugar-media/2026-12-07-post2.jpg",
+  "story2_url": "https://waste2arte.netlify.app/lugar-media/2026-12-07-story2.mp4",
+  "legenda_post2": {
+   "casasdailha.portocovo": "Paredes de pedra que olham o mar há mais de quatrocentos anos.\n\nO Forte do Pessegueiro, a 5 minutos das Casas da Ilha. Vale a visita ao fim da tarde, quando o vento acalma.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #ForteDoPessegueiro #IlhaDoPessegueiro"
   }
  },
  {
