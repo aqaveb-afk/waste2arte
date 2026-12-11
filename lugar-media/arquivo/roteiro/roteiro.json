@@ -113,7 +113,7 @@
    "id": "praia-dos-banhos",
    "nome": "Praia dos Banhos",
    "localidade": "Porto Covo, Sines",
-   "onde_fica": "Logo a sul da praia sem nome, antes da Praia da Gaivota e do farolim (posição pelo OpenStreetMap, que escreve «Praia do Banho»; pin do António por ler).",
+   "onde_fica": "Logo a sul da praia sem nome, antes da Praia da Gaivota e do farolim (posição pelo OpenStreetMap, que escreve «Praia do Banho»; o pin do António para esta praia ficou por ler).",
    "notas": [
     "Lote de 18 fotos e 2 vídeos enviado a 11/12/2026 com a legenda «praia dos banhos»: inclui farolim, banco branco, escadarias e rochedos. Por confirmar que fotos são de que sítio.",
     "Costa da vila de norte para sul (OpenStreetMap): Praia Grande, Espingardeiro, praia sem nome, Praia do Banho, Praia da Gaivota, farolim, Praia Pequena, Praia dos Buizinhos."
@@ -149,6 +149,39 @@
      "data": "2027-01-10",
      "tipo": "post poético",
      "titulo": "escada"
+    }
+   ]
+  },
+  {
+   "id": "farol-de-porto-covo",
+   "nome": "Farol de Porto Covo",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.852035,
+    -8.797424
+   ],
+   "onde_fica": "Na ponta da falésia, a dois passos da vila, a sul da Praia dos Banhos.",
+   "notas": [
+    "Pequeno farol às riscas vermelhas e brancas; o António pediu que se chame «Farol de Porto Covo» (11/12/2026).",
+    "Vê-se a Ilha do Pessegueiro para sul; dunas e chorões à volta; ponto de paragem de quem passeia na falésia."
+   ],
+   "arquivo": "lugar-media/arquivo/farol-de-porto-covo-2026-12-11/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-farol.jpg",
+   "publicacoes": [
+    {
+     "data": "2027-01-16",
+     "tipo": "carrossel + mapa",
+     "titulo": "Farol de Porto Covo"
+    },
+    {
+     "data": "2027-01-18",
+     "tipo": "reel",
+     "titulo": "Farol de Porto Covo"
+    },
+    {
+     "data": "2027-01-20",
+     "tipo": "post",
+     "titulo": "Ficar"
     }
    ]
   },
