@@ -52,11 +52,28 @@
    "fonte_coordenadas": "OpenStreetMap; pino do António em 37.854936, -8.793947 (https://maps.app.goo.gl/mcpBKde8VBbkGbSD7)",
    "onde_fica": "Entre a vila de Porto Covo e a Praia Grande.",
    "notas": [
-    "Falta confirmar com o António quais das fotos do 2.º lote são desta praia."
+    "Enseada de rocha escura em camadas e areia clara, por baixo da falésia; vê-se bem de cima (fotos e vídeos do António, 11/12/2026, confirmados por ele como sendo desta praia).",
+    "Do lado norte vê-se ao longe o banco branco da falésia e, ao fundo, Sines."
    ],
-   "arquivo": "lugar-media/arquivo/porto-covo-2026-12-11-lote2/",
+   "arquivo": "lugar-media/arquivo/praia-do-espingardeiro-2026-12-11/",
    "mapa": "lugar-media/arquivo/roteiro/post-mapa-espingardeiro.jpg",
-   "publicacoes": []
+   "publicacoes": [
+    {
+     "data": "2027-01-02",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia do Espingardeiro"
+    },
+    {
+     "data": "2027-01-04",
+     "tipo": "reel",
+     "titulo": "Praia do Espingardeiro"
+    },
+    {
+     "data": "2027-01-06",
+     "tipo": "post",
+     "titulo": "Contraluz"
+    }
+   ]
   },
   {
    "id": "forte-do-pessegueiro",
@@ -75,5 +92,9 @@
     }
    ]
   }
+ ],
+ "estilo": [
+  "Filtro suave para equilibrar as fotos (sombras levantadas, brancos seguros), pedido do António a 11/12/2026.",
+  "Cada série de praia leva um cartão «Onde fica» com mapa OpenStreetMap (crédito © OpenStreetMap)."
  ]
 }

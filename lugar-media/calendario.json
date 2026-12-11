@@ -867,12 +867,42 @@
   }
  },
  {
+  "data": "2027-01-02",
+  "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-02-post1.jpg",
+  "post1_carrossel": [
+   "https://waste2arte.netlify.app/lugar-media/2027-01-02-carrossel-1.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-02-carrossel-2.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-02-carrossel-3.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-02-carrossel-4.jpg"
+  ],
+  "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-02-story1.mp4",
+  "legenda_post1": {
+   "casasdailha.portocovo": "Uma enseada entre a vila e a Praia Grande.\n\nA Praia do Espingardeiro, em Porto Covo: rocha escura em camadas, areia clara e o mar a entrar pelos intervalos. Vista de cima, muda de desenho a cada maré.\n\nDesliza para ver; no fim está o mapa.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaDoEspingardeiro #CostaAlentejana"
+  }
+ },
+ {
+  "data": "2027-01-04",
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2027-01-04-reel.mp4",
+  "titulo_reel": "Praia do Espingardeiro",
+  "legenda_reel": {
+   "casasdailha.portocovo": "Há praias que se veem primeiro de cima.\n\nAreia clara, rocha escura e o mar a entrar devagar. É a Praia do Espingardeiro, em Porto Covo, entre a vila e a Praia Grande.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaDoEspingardeiro #CostaAlentejana"
+  }
+ },
+ {
   "data": "2027-01-05",
   "lab": "EasyLearn",
   "lab_url": "https://waste2arte.netlify.app/lugar-media/2026-12-01-lab.mp4",
   "story_lab_url": "https://waste2arte.netlify.app/lugar-media/2026-12-01-story-lab.mp4",
   "legenda_lab": {
    "casasdailha.portocovo": "Inglês, uma lição de cada vez.\n\nPouco tempo, todos os dias. A EasyLearn foi pensada assim: lições curtas, um objetivo diário e vontade de voltar amanhã. Aqui no campo até há tempo para criar.\n\nLaboratório AI · Casas da Ilha · nº 08\n\nExperimenta em https://easylearn-ingles.netlify.app\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#LugarDePortoCovo #CasasDaIlha #PortoCovo #AlentejoLitoral #FeitoNoLugar #IAnoCampo #EasyLearn #Ingles #LaboratorioAI"
+  }
+ },
+ {
+  "data": "2027-01-06",
+  "post2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-06-post2.jpg",
+  "story2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-06-story2.mp4",
+  "legenda_post2": {
+   "casasdailha.portocovo": "Contra o sol, a praia fica em silêncio.\n\nA Praia do Espingardeiro a meio da manhã, com a falésia ainda à sombra e a vila de Porto Covo lá em cima.\n\nGuarda para a tua próxima escapada.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaDoEspingardeiro #CostaAlentejana"
   }
  },
  {
