@@ -119,7 +119,38 @@
     "Costa da vila de norte para sul (OpenStreetMap): Praia Grande, Espingardeiro, praia sem nome, Praia do Banho, Praia da Gaivota, farolim, Praia Pequena, Praia dos Buizinhos."
    ],
    "arquivo": "lugar-media/arquivo/praia-dos-banhos-2026-12-11/",
-   "publicacoes": []
+   "publicacoes": [
+    {
+     "data": "2026-12-24",
+     "tipo": "post poético",
+     "titulo": "gaivotas"
+    },
+    {
+     "data": "2026-12-27",
+     "tipo": "post poético",
+     "titulo": "vedacao"
+    },
+    {
+     "data": "2026-12-31",
+     "tipo": "post poético",
+     "titulo": "escadaria"
+    },
+    {
+     "data": "2027-01-03",
+     "tipo": "post poético",
+     "titulo": "turquesa"
+    },
+    {
+     "data": "2027-01-07",
+     "tipo": "post poético",
+     "titulo": "praia"
+    },
+    {
+     "data": "2027-01-10",
+     "tipo": "post poético",
+     "titulo": "escada"
+    }
+   ]
   },
   {
    "id": "forte-do-pessegueiro",
@@ -141,6 +172,9 @@
  ],
  "estilo": [
   "Filtro suave para equilibrar as fotos (sombras levantadas, brancos seguros), pedido do António a 11/12/2026.",
-  "Cada série de praia leva um cartão «Onde fica» com mapa OpenStreetMap (crédito © OpenStreetMap)."
+  "Cada série de praia leva um cartão «Onde fica» com mapa OpenStreetMap (crédito © OpenStreetMap).",
+  "Fotos de sítios por identificar: usar em posts poéticos sobre Porto Covo, intercalados nos dias livres ou quando não houver mais nada (António, 11/12/2026).",
+  "Passadiços, escadas e caminhos: título «Caminhos», textos mais filosóficos ligados ao Trilho dos Pescadores, ao parque natural, à natureza e à beleza (António, 11/12/2026).",
+  "O farol/farolim da vila chama-se nas publicações «Farol de Porto Covo» (António, 11/12/2026)."
  ]
 }
