@@ -1,0 +1,79 @@
+{
+ "nota": "Ficha de lugares para o roteiro/livro que o António quer fazer mais tarde com tudo o que se publica (pedido de 11/12/2026). Acrescentar um lugar sempre que se publicar uma série nova; guardar nome, coordenadas, onde fica, material em arquivo e publicações.",
+ "lugares": [
+  {
+   "id": "praia-grande",
+   "nome": "Praia Grande",
+   "localidade": "Porto Covo, Sines",
+   "lat": 37.8572224,
+   "lon": -8.7936149,
+   "fonte_coordenadas": "OpenStreetMap",
+   "onde_fica": "Logo a norte da vila de Porto Covo. As letras «Porto ❤ Covo» estão no parque de estacionamento da praia (indicação do António).",
+   "notas": [
+    "Banco branco no alto da falésia, ao fim de um caminho de terra (pelas imagens; confirmar localização exata com o António).",
+    "Navios ao largo, a caminho do porto de Sines, visíveis da praia."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-grande-2026-12-11/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-praia-grande.jpg",
+   "publicacoes": [
+    {
+     "data": "2026-12-21",
+     "tipo": "carrossel",
+     "titulo": "Praia Grande"
+    },
+    {
+     "data": "2026-12-23",
+     "tipo": "reel",
+     "titulo": "Praia Grande"
+    },
+    {
+     "data": "2026-12-26",
+     "tipo": "post",
+     "titulo": "O banco branco"
+    },
+    {
+     "data": "2026-12-28",
+     "tipo": "reel",
+     "titulo": "O banco"
+    },
+    {
+     "data": "2026-12-30",
+     "tipo": "post",
+     "titulo": "Letras Porto Covo"
+    }
+   ]
+  },
+  {
+   "id": "praia-do-espingardeiro",
+   "nome": "Praia do Espingardeiro",
+   "localidade": "Porto Covo, Sines",
+   "lat": 37.8550566,
+   "lon": -8.7938456,
+   "fonte_coordenadas": "OpenStreetMap; pino do António em 37.854936, -8.793947 (https://maps.app.goo.gl/mcpBKde8VBbkGbSD7)",
+   "onde_fica": "Entre a vila de Porto Covo e a Praia Grande.",
+   "notas": [
+    "Falta confirmar com o António quais das fotos do 2.º lote são desta praia."
+   ],
+   "arquivo": "lugar-media/arquivo/porto-covo-2026-12-11-lote2/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-espingardeiro.jpg",
+   "publicacoes": []
+  },
+  {
+   "id": "forte-do-pessegueiro",
+   "nome": "Forte da Ilha do Pessegueiro (forte de terra)",
+   "localidade": "Porto Covo, Sines",
+   "onde_fica": "A 5 minutos das Casas da Ilha, em frente à Ilha do Pessegueiro.",
+   "notas": [
+    "Construção iniciada em 1588, projeto de Filippo Terzi; em 1590 começa o forte de Santo Alberto na Ilha; o porto entre os dois nunca foi acabado.",
+    "Rocha cortada em blocos junto ao forte: pergunta feita aos seguidores a 29/11/2026, resposta por confirmar."
+   ],
+   "publicacoes": [
+    {
+     "data": "2026-11-29",
+     "tipo": "carrossel + reel + post-inquérito",
+     "titulo": "Forte do Pessegueiro"
+    }
+   ]
+  }
+ ]
+}
