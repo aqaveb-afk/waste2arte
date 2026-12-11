@@ -3,3 +3,6 @@ Fotos: 01 farol com a vila ao fundo (pessoa e cão na base); 02-04 contraluz, co
 O vídeo deste envio e a foto da falésia são iguais aos do lote «Praia dos Banhos» (banhos-video-2-farolim.mp4 e banhos-03-farolim-falesia.jpg), guardados em ../praia-dos-banhos-2026-12-11/.
 Usado (série «Farol de Porto Covo», 16 a 20 jan 2027): fotos 07, 03, 05 + mapa no carrossel de 16 jan; vídeo + fotos 07 e 04 no reel de 18 jan; foto 06 no post de 20 jan.
 Por usar: fotos 01, 02 e as do farol no lote dos Banhos (03-05).
+2.º ENVIO (11/12, «Mais farol»): fotos 08-09 farol visto da falésia em frente, com rebentação (pessoa de amarelo, muito pequena, na base); vídeo 2 (23 s) o mesmo ponto de vista, com chorões em primeiro plano.
+Usado: foto 09 no post de 17 jan 2027; vídeo 2 no reel «O farol, de longe» de 22 jan 2027. Por usar: foto 08.
+Nota: desde 11/12 os temas saem misturados; as datas da série inicial mudaram (ver calendario.json e roteiro.json).
