@@ -197,6 +197,34 @@
    ]
   },
   {
+   "id": "praia-dos-buizinhos",
+   "nome": "Praia dos Buizinhos",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.8496749,
+    -8.7955809
+   ],
+   "onde_fica": "No fim da vila, a caminho do porto de pesca; desce-se por uma escada de madeira.",
+   "notas": [
+    "Placa de azulejo no local: «Porque nas suas areias existem muitos búzios com os quais se fazem peças de artesanato».",
+    "Enseada pequena de areia entre falésias; para sul vê-se a Ilha do Pessegueiro."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-dos-buizinhos-2026-12-11/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-buizinhos.jpg",
+   "publicacoes": [
+    {
+     "data": "2027-01-14",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia dos Buizinhos"
+    },
+    {
+     "data": "2027-01-24",
+     "tipo": "post Caminhos",
+     "titulo": "A escada"
+    }
+   ]
+  },
+  {
    "id": "forte-do-pessegueiro",
    "nome": "Forte da Ilha do Pessegueiro (forte de terra)",
    "localidade": "Porto Covo, Sines",
@@ -222,5 +250,23 @@
   "O farol/farolim da vila chama-se nas publicações «Farol de Porto Covo» (António, 11/12/2026).",
   "Misturar os temas: nunca uma série toda seguida do mesmo sítio; alternar farol, praia, campo, receita, caminhos (António, 11/12/2026). Os ficheiros mantêm a data original no nome.",
   "Nunca repetir fotos: cada foto entra numa só peça, e fotos quase iguais (mesmo enquadramento) contam como a mesma; reels de um sítio não reutilizam fotos do carrossel (António, 11/12/2026)."
+ ],
+ "receitas": [
+  {
+   "data": "2026-12-27",
+   "titulo": "Pizza de massa mãe"
+  },
+  {
+   "data": "2027-01-01",
+   "titulo": "Sopa de tomate à alentejana"
+  },
+  {
+   "data": "2027-01-07",
+   "titulo": "Berbigão com alho e coentros"
+  },
+  {
+   "data": "2027-01-19",
+   "titulo": "Bruschetta à algarvia"
+  }
  ]
 }
