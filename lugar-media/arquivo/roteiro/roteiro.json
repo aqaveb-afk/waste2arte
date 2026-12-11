@@ -76,6 +76,40 @@
    ]
   },
   {
+   "id": "praia-sem-nome",
+   "nome": "Praia sem nome",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.853113,
+    -8.795031
+   ],
+   "onde_fica": "Na falésia, entre a vila de Porto Covo e a Praia do Espingardeiro.",
+   "notas": [
+    "Sem nome e sem acesso (palavras do António, 11/12/2026). Só se chega em marés grandes, pela praia do lado, «a Praia dos…» (nome por confirmar com o António).",
+    "Vê-se de cima, do caminho da falésia: enseada de areia clara, rochedos de pé, um marco de madeira no topo; Sines ao fundo.",
+    "Nas publicações não se indica forma de descer."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-sem-nome-2026-12-11/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-sem-nome.jpg",
+   "publicacoes": [
+    {
+     "data": "2027-01-09",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia sem nome"
+    },
+    {
+     "data": "2027-01-11",
+     "tipo": "reel",
+     "titulo": "Praia sem nome"
+    },
+    {
+     "data": "2027-01-13",
+     "tipo": "post",
+     "titulo": "O marco"
+    }
+   ]
+  },
+  {
    "id": "forte-do-pessegueiro",
    "nome": "Forte da Ilha do Pessegueiro (forte de terra)",
    "localidade": "Porto Covo, Sines",

@@ -915,12 +915,42 @@
   }
  },
  {
+  "data": "2027-01-09",
+  "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-09-post1.jpg",
+  "post1_carrossel": [
+   "https://waste2arte.netlify.app/lugar-media/2027-01-09-carrossel-1.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-09-carrossel-2.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-09-carrossel-3.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-09-carrossel-4.jpg"
+  ],
+  "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-09-story1.mp4",
+  "legenda_post1": {
+   "casasdailha.portocovo": "Não tem nome nem caminho. Vê-se de cima.\n\nNa falésia de Porto Covo, entre a vila e a Praia do Espingardeiro, há uma enseada de areia clara guardada por rochedos de pé. Não tem acesso, e é assim que se mantém: areia sem pegadas e o mar a entrar por onde a rocha deixa.\n\nFica para ver da falésia, sem descer. Desliza; no fim está o mapa.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #CostaAlentejana #PraiasSecretas"
+  }
+ },
+ {
+  "data": "2027-01-11",
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2027-01-11-reel.mp4",
+  "titulo_reel": "Praia sem nome",
+  "legenda_reel": {
+   "casasdailha.portocovo": "Há uma praia que não vem nos mapas.\n\nSem nome e sem caminho, entre a vila de Porto Covo e a Praia do Espingardeiro. Rochedos de pé, areia clara e ninguém lá em baixo. Fica para quem olha de cima, da falésia.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #CostaAlentejana #PraiasSecretas"
+  }
+ },
+ {
   "data": "2027-01-12",
   "lab": "Lara Stylish",
   "lab_url": "https://waste2arte.netlify.app/lugar-media/2026-12-08-lab.mp4",
   "story_lab_url": "https://waste2arte.netlify.app/lugar-media/2026-12-08-story-lab.mp4",
   "legenda_lab": {
    "casasdailha.portocovo": "Escolher o visual é divertido.\n\nAntes de comprar, olhar para o roupeiro. A Lara Stylish junta peças que já existem e sugere três maneiras de as vestir. Aqui no campo até há tempo para criar.\n\nLaboratório AI · Casas da Ilha · nº 10\n\nExperimenta em https://lara-personal-stylish.netlify.app\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#LugarDePortoCovo #CasasDaIlha #PortoCovo #AlentejoLitoral #FeitoNoLugar #IAnoCampo #LaraStylish #Moda #LaboratorioAI"
+  }
+ },
+ {
+  "data": "2027-01-13",
+  "post2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-13-post2.jpg",
+  "story2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-13-story2.mp4",
+  "legenda_post2": {
+   "casasdailha.portocovo": "Um marco na falésia e a praia lá em baixo.\n\nA praia sem nome de Porto Covo vista do caminho da falésia, com Sines ao fundo. Não tem acesso; a melhor vista é mesmo esta.\n\nGuarda para o teu próximo passeio à beira-mar.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #CostaAlentejana #PraiasSecretas"
   }
  },
  {
