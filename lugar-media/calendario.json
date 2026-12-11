@@ -1105,6 +1105,19 @@
   }
  },
  {
+  "data": "2027-01-23",
+  "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-23-post1.jpg",
+  "post1_carrossel": [
+   "https://waste2arte.netlify.app/lugar-media/2027-01-23-carrossel-1.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-23-carrossel-2.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-23-carrossel-3.jpg"
+  ],
+  "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-23-story1.mp4",
+  "legenda_post1": {
+   "casasdailha.portocovo": "Uma meia-lua de areia e seixo, vista de cima.\n\nA Praia da Engardaceira fica a sul de Porto Covo, depois do porto de pesca, no caminho para a Ilha do Pessegueiro. É uma enseada abrigada, de falésia dourada e água tão clara que se vê o fundo.\n\nDesliza para ver; no fim está o mapa.\n\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #PraiaDaEngardaceira #AlentejoLitoral #CostaAlentejana"
+  }
+ },
+ {
   "data": "2027-01-24",
   "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-24-post1.jpg",
   "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-24-story1.mp4",
@@ -1118,6 +1131,14 @@
   "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-26-story1.mp4",
   "legenda_post1": {
    "casasdailha.portocovo": "Há caminhos que existem para não deixar marca.\n\nO passadiço a sul de Porto Covo foi feito para proteger as dunas e as arribas do Sudoeste Alentejano e Costa Vicentina: anda-se por cima, e a natureza fica como estava. Ao fundo, a Ilha do Pessegueiro.\n\nTalvez seja essa a melhor maneira de passar por um sítio bonito.\n\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #TrilhoDosPescadores #RotaVicentina #CostaVicentina #IlhaDoPessegueiro #Caminhar"
+  }
+ },
+ {
+  "data": "2027-01-28",
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2027-01-28-reel.mp4",
+  "titulo_reel": "Praia da Engardaceira",
+  "legenda_reel": {
+   "casasdailha.portocovo": "A sul da vila, a costa abre uma enseada.\n\nÁgua clara, quase parada, e uma onda de cada vez na areia. É a Praia da Engardaceira, em Porto Covo, a caminho da Ilha do Pessegueiro.\n\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #PraiaDaEngardaceira #AlentejoLitoral #CostaAlentejana"
   }
  }
 ]

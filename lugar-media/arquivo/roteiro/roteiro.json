@@ -248,6 +248,34 @@
    ]
   },
   {
+   "id": "praia-da-engardaceira",
+   "nome": "Praia da Engardaceira",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.846413,
+    -8.792951
+   ],
+   "onde_fica": "A sul da vila, depois do porto de pesca, a caminho da Ilha do Pessegueiro; o passadiço do trilho passa por cima.",
+   "notas": [
+    "Nome por confirmar: o António escreveu «engraçadeira»; o OpenStreetMap regista «Engardaceira» neste ponto.",
+    "Enseada abrigada de areia e seixo, falésia dourada, água muito clara."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-da-engardaceira-2026-12-11/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-engardaceira.jpg",
+   "publicacoes": [
+    {
+     "data": "2027-01-23",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia da Engardaceira"
+    },
+    {
+     "data": "2027-01-28",
+     "tipo": "reel",
+     "titulo": "Praia da Engardaceira"
+    }
+   ]
+  },
+  {
    "id": "forte-do-pessegueiro",
    "nome": "Forte da Ilha do Pessegueiro (forte de terra)",
    "localidade": "Porto Covo, Sines",
