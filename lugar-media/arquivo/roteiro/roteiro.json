@@ -231,7 +231,8 @@
    "onde_fica": "Início do trilho depois de Porto Covo, antes de chegar à Ilha do Pessegueiro (António, 11/12/2026).",
    "notas": [
     "Passadiço de madeira sobre as dunas, com miradouro de corrimão no fim e a Ilha do Pessegueiro em frente.",
-    "Placa «Proteção Costeira»: obra de reposição do ambiente natural e proteção dos sistemas dunares e arribas do Sudoeste Alentejano e Costa Vicentina (troço Porto Covo Sul), cofinanciada pela União Europeia."
+    "Placa «Proteção Costeira»: obra de reposição do ambiente natural e proteção dos sistemas dunares e arribas do Sudoeste Alentejano e Costa Vicentina (troço Porto Covo Sul), cofinanciada pela União Europeia.",
+    "Pegadas no trilho: «seguir as pegadas, no meio do nada com tudo à volta» (António, 11/12/2026). Arquivo em lugar-media/arquivo/pegadas-no-trilho-2026-12-11/."
    ],
    "arquivo": "lugar-media/arquivo/trilho-passadico-sul-2026-12-11/",
    "publicacoes": [
@@ -244,6 +245,11 @@
      "data": "2027-01-26",
      "tipo": "post Caminhos",
      "titulo": "Não deixar marca"
+    },
+    {
+     "data": "2027-01-30",
+     "tipo": "carrossel",
+     "titulo": "Pegadas"
     }
    ]
   },
