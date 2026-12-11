@@ -85,7 +85,7 @@
    ],
    "onde_fica": "Na falésia, entre a vila de Porto Covo e a Praia do Espingardeiro.",
    "notas": [
-    "Sem nome e sem acesso (palavras do António, 11/12/2026). Só se chega em marés grandes, pela praia do lado, «a Praia dos…» (nome por confirmar com o António).",
+    "Sem nome e sem acesso (palavras do António, 11/12/2026). Só se chega em marés grandes, pela praia do lado, a Praia dos Banhos (nome dado pelo António; no OpenStreetMap «Praia do Banho»).",
     "Vê-se de cima, do caminho da falésia: enseada de areia clara, rochedos de pé, um marco de madeira no topo; Sines ao fundo.",
     "Nas publicações não se indica forma de descer."
    ],
@@ -108,6 +108,18 @@
      "titulo": "O marco"
     }
    ]
+  },
+  {
+   "id": "praia-dos-banhos",
+   "nome": "Praia dos Banhos",
+   "localidade": "Porto Covo, Sines",
+   "onde_fica": "Logo a sul da praia sem nome, antes da Praia da Gaivota e do farolim (posição pelo OpenStreetMap, que escreve «Praia do Banho»; pin do António por ler).",
+   "notas": [
+    "Lote de 18 fotos e 2 vídeos enviado a 11/12/2026 com a legenda «praia dos banhos»: inclui farolim, banco branco, escadarias e rochedos. Por confirmar que fotos são de que sítio.",
+    "Costa da vila de norte para sul (OpenStreetMap): Praia Grande, Espingardeiro, praia sem nome, Praia do Banho, Praia da Gaivota, farolim, Praia Pequena, Praia dos Buizinhos."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-dos-banhos-2026-12-11/",
+   "publicacoes": []
   },
   {
    "id": "forte-do-pessegueiro",
