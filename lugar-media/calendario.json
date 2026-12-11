@@ -803,6 +803,19 @@
   }
  },
  {
+  "data": "2026-12-21",
+  "post1_url": "https://waste2arte.netlify.app/lugar-media/2026-12-21-post1.jpg",
+  "post1_carrossel": [
+   "https://waste2arte.netlify.app/lugar-media/2026-12-21-carrossel-1.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2026-12-21-carrossel-2.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2026-12-21-carrossel-3.jpg"
+  ],
+  "story1_url": "https://waste2arte.netlify.app/lugar-media/2026-12-21-story1.mp4",
+  "legenda_post1": {
+   "casasdailha.portocovo": "Há manhãs em que a praia é só tua.\n\nA Praia Grande, em Porto Covo, num dia de inverno: areia larga, falésia dourada e, lá ao fundo, os navios a passar devagar.\n\nFica a 5 minutos das Casas da Ilha. Desliza para ver.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
+  }
+ },
+ {
   "data": "2026-12-22",
   "cm": "Pousa leve",
   "cm_url": "https://waste2arte.netlify.app/lugar-media/2026-12-22-cm.mp4",
@@ -812,12 +825,44 @@
   }
  },
  {
+  "data": "2026-12-23",
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2026-12-23-reel.mp4",
+  "titulo_reel": "Praia Grande",
+  "legenda_reel": {
+   "casasdailha.portocovo": "Há manhãs em que a praia é só tua.\n\nAreia larga, mar inteiro e os navios lá ao fundo, a passar devagar. É a Praia Grande, em Porto Covo, a 5 minutos das Casas da Ilha.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
+  }
+ },
+ {
+  "data": "2026-12-26",
+  "post2_url": "https://waste2arte.netlify.app/lugar-media/2026-12-26-post2.jpg",
+  "story2_url": "https://waste2arte.netlify.app/lugar-media/2026-12-26-story2.mp4",
+  "legenda_post2": {
+   "casasdailha.portocovo": "Há um banco branco virado para o mar.\n\nFica no alto da falésia, ao fim de um caminho de terra, por cima da Praia Grande. Não tem horário nem lista de espera.\n\nGuarda para a tua próxima escapada a Porto Covo.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
+  }
+ },
+ {
+  "data": "2026-12-28",
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2026-12-28-reel.mp4",
+  "titulo_reel": "O banco",
+  "legenda_reel": {
+   "casasdailha.portocovo": "Há um caminho de terra que acaba num banco branco.\n\nSenta-te. O mar faz o resto.\n\nPraia Grande, Porto Covo, a 5 minutos das Casas da Ilha.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
+  }
+ },
+ {
   "data": "2026-12-29",
   "cm": "Da escolha à chave",
   "cm_url": "https://waste2arte.netlify.app/lugar-media/2026-12-29-cm.mp4",
   "cm_capa_url": "https://waste2arte.netlify.app/lugar-media/2026-12-29-cm-capa.jpg",
   "legenda_cm": {
    "casasdailha.portocovo": "Da escolha à chave.\n\nEscolhe. Assina. Vê nascer. Entra. O caminho até à Casa Marginal tem quatro passos e nenhum deles é uma obra interminável.\n\nA casa é construída em oficina enquanto o terreno se prepara. No fim chega pronta, com arquitetura, isolamento e acabamentos já feitos.\n\nCasas Modulares com Assinatura\nBrevemente nas #casasdailha\n\nImagens do projeto · 8/8\nVê o projeto em https://casamarginal-arqritabergano.netlify.app\n\n@alentejomodular · @casasdailha.portocovo · @lugardeportocovo\n\n#CasaMarginal #AlentejoModular #CasasModulares #CasasModularesComAssinatura #CasasDeMadeira #Arquitetura #PortoCovo #AlentejoLitoral #LugarDePortoCovo #LaboratorioAI"
+  }
+ },
+ {
+  "data": "2026-12-30",
+  "post1_url": "https://waste2arte.netlify.app/lugar-media/2026-12-30-post1.jpg",
+  "story1_url": "https://waste2arte.netlify.app/lugar-media/2026-12-30-story1.mp4",
+  "legenda_post1": {
+   "casasdailha.portocovo": "Está escrito à entrada da praia.\n\nPorto, coração, Covo: as letras que recebem quem chega à Praia Grande. A foto da praxe tira-se aqui; o resto do dia passa-se lá em baixo, na areia.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
   }
  },
  {
