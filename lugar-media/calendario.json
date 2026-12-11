@@ -827,10 +827,16 @@
  },
  {
   "data": "2026-12-23",
-  "reel_url": "https://waste2arte.netlify.app/lugar-media/2026-12-23-reel.mp4",
-  "titulo_reel": "Praia Grande",
-  "legenda_reel": {
-   "casasdailha.portocovo": "Há manhãs em que a praia é só tua.\n\nAreia larga, mar inteiro e os navios lá ao fundo, a passar devagar. É a Praia Grande, em Porto Covo, a 5 minutos das Casas da Ilha.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
+  "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-16-post1.jpg",
+  "post1_carrossel": [
+   "https://waste2arte.netlify.app/lugar-media/2027-01-16-carrossel-1.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-16-carrossel-2.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-16-carrossel-3.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-16-carrossel-4.jpg"
+  ],
+  "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-16-story1.mp4",
+  "legenda_post1": {
+   "casasdailha.portocovo": "Às riscas, à beira da falésia, de frente para o mar.\n\nO Farol de Porto Covo é pequeno como a vila que guarda: vermelho e branco, sozinho na ponta da falésia, com as dunas atrás e a Ilha do Pessegueiro a sul. Chega-se a pé, em dois minutos, e fica-se muito mais do que isso.\n\nDesliza para ver; no fim está o mapa.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #FarolDePortoCovo #AlentejoLitoral #CostaAlentejana"
   }
  },
  {
@@ -843,10 +849,16 @@
  },
  {
   "data": "2026-12-26",
-  "post2_url": "https://waste2arte.netlify.app/lugar-media/2026-12-26-post2.jpg",
-  "story2_url": "https://waste2arte.netlify.app/lugar-media/2026-12-26-story2.mp4",
-  "legenda_post2": {
-   "casasdailha.portocovo": "Há um banco branco virado para o mar.\n\nFica no alto da falésia, ao fim de um caminho de terra, por cima da Praia Grande. Não tem horário nem lista de espera.\n\nGuarda para a tua próxima escapada a Porto Covo.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
+  "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-02-post1.jpg",
+  "post1_carrossel": [
+   "https://waste2arte.netlify.app/lugar-media/2027-01-02-carrossel-1.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-02-carrossel-2.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-02-carrossel-3.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-02-carrossel-4.jpg"
+  ],
+  "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-02-story1.mp4",
+  "legenda_post1": {
+   "casasdailha.portocovo": "Uma enseada entre a vila e a Praia Grande.\n\nA Praia do Espingardeiro, em Porto Covo: rocha escura em camadas, areia clara e o mar a entrar pelos intervalos. Vista de cima, muda de desenho a cada maré.\n\nDesliza para ver; no fim está o mapa.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaDoEspingardeiro #CostaAlentejana"
   }
  },
  {
@@ -859,10 +871,10 @@
  },
  {
   "data": "2026-12-28",
-  "reel_url": "https://waste2arte.netlify.app/lugar-media/2026-12-28-reel.mp4",
-  "titulo_reel": "O banco",
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2026-12-23-reel.mp4",
+  "titulo_reel": "Praia Grande",
   "legenda_reel": {
-   "casasdailha.portocovo": "Há um caminho de terra que acaba num banco branco.\n\nSenta-te. O mar faz o resto.\n\nPraia Grande, Porto Covo, a 5 minutos das Casas da Ilha.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
+   "casasdailha.portocovo": "Há manhãs em que a praia é só tua.\n\nAreia larga, mar inteiro e os navios lá ao fundo, a passar devagar. É a Praia Grande, em Porto Covo, a 5 minutos das Casas da Ilha.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
   }
  },
  {
@@ -876,10 +888,16 @@
  },
  {
   "data": "2026-12-30",
-  "post1_url": "https://waste2arte.netlify.app/lugar-media/2026-12-30-post1.jpg",
-  "story1_url": "https://waste2arte.netlify.app/lugar-media/2026-12-30-story1.mp4",
+  "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-09-post1.jpg",
+  "post1_carrossel": [
+   "https://waste2arte.netlify.app/lugar-media/2027-01-09-carrossel-1.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-09-carrossel-2.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-09-carrossel-3.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-09-carrossel-4.jpg"
+  ],
+  "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-09-story1.mp4",
   "legenda_post1": {
-   "casasdailha.portocovo": "Está escrito à entrada da praia.\n\nPorto, coração, Covo: as letras que recebem quem chega à Praia Grande. A foto da praxe tira-se aqui; o resto do dia passa-se lá em baixo, na areia.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
+   "casasdailha.portocovo": "Não tem nome nem caminho. Vê-se de cima.\n\nNa falésia de Porto Covo, entre a vila e a Praia do Espingardeiro, há uma enseada de areia clara guardada por rochedos de pé. Não tem acesso, e é assim que se mantém: areia sem pegadas e o mar a entrar por onde a rocha deixa.\n\nFica para ver da falésia, sem descer. Desliza; no fim está o mapa.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #CostaAlentejana #PraiasSecretas"
   }
  },
  {
@@ -892,16 +910,10 @@
  },
  {
   "data": "2027-01-02",
-  "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-02-post1.jpg",
-  "post1_carrossel": [
-   "https://waste2arte.netlify.app/lugar-media/2027-01-02-carrossel-1.jpg",
-   "https://waste2arte.netlify.app/lugar-media/2027-01-02-carrossel-2.jpg",
-   "https://waste2arte.netlify.app/lugar-media/2027-01-02-carrossel-3.jpg",
-   "https://waste2arte.netlify.app/lugar-media/2027-01-02-carrossel-4.jpg"
-  ],
-  "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-02-story1.mp4",
-  "legenda_post1": {
-   "casasdailha.portocovo": "Uma enseada entre a vila e a Praia Grande.\n\nA Praia do Espingardeiro, em Porto Covo: rocha escura em camadas, areia clara e o mar a entrar pelos intervalos. Vista de cima, muda de desenho a cada maré.\n\nDesliza para ver; no fim está o mapa.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaDoEspingardeiro #CostaAlentejana"
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2027-01-18-reel.mp4",
+  "titulo_reel": "Farol de Porto Covo",
+  "legenda_reel": {
+   "casasdailha.portocovo": "Cá em baixo, o mar não descansa. Lá em cima, o farol não se mexe.\n\nO Farol de Porto Covo, vermelho e branco contra o azul, na ponta da falésia. Ao fundo, a Ilha do Pessegueiro.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #FarolDePortoCovo #AlentejoLitoral #CostaAlentejana"
   }
  },
  {
@@ -931,10 +943,10 @@
  },
  {
   "data": "2027-01-06",
-  "post2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-06-post2.jpg",
-  "story2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-06-story2.mp4",
+  "post2_url": "https://waste2arte.netlify.app/lugar-media/2026-12-26-post2.jpg",
+  "story2_url": "https://waste2arte.netlify.app/lugar-media/2026-12-26-story2.mp4",
   "legenda_post2": {
-   "casasdailha.portocovo": "Contra o sol, a praia fica em silêncio.\n\nA Praia do Espingardeiro a meio da manhã, com a falésia ainda à sombra e a vila de Porto Covo lá em cima.\n\nGuarda para a tua próxima escapada.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaDoEspingardeiro #CostaAlentejana"
+   "casasdailha.portocovo": "Há um banco branco virado para o mar.\n\nFica no alto da falésia, ao fim de um caminho de terra, por cima da Praia Grande. Não tem horário nem lista de espera.\n\nGuarda para a tua próxima escapada a Porto Covo.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
   }
  },
  {
@@ -956,16 +968,10 @@
  },
  {
   "data": "2027-01-09",
-  "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-09-post1.jpg",
-  "post1_carrossel": [
-   "https://waste2arte.netlify.app/lugar-media/2027-01-09-carrossel-1.jpg",
-   "https://waste2arte.netlify.app/lugar-media/2027-01-09-carrossel-2.jpg",
-   "https://waste2arte.netlify.app/lugar-media/2027-01-09-carrossel-3.jpg",
-   "https://waste2arte.netlify.app/lugar-media/2027-01-09-carrossel-4.jpg"
-  ],
-  "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-09-story1.mp4",
-  "legenda_post1": {
-   "casasdailha.portocovo": "Não tem nome nem caminho. Vê-se de cima.\n\nNa falésia de Porto Covo, entre a vila e a Praia do Espingardeiro, há uma enseada de areia clara guardada por rochedos de pé. Não tem acesso, e é assim que se mantém: areia sem pegadas e o mar a entrar por onde a rocha deixa.\n\nFica para ver da falésia, sem descer. Desliza; no fim está o mapa.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #CostaAlentejana #PraiasSecretas"
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2027-01-11-reel.mp4",
+  "titulo_reel": "Praia sem nome",
+  "legenda_reel": {
+   "casasdailha.portocovo": "Há uma praia que não vem nos mapas.\n\nSem nome e sem caminho, entre a vila de Porto Covo e a Praia do Espingardeiro. Rochedos de pé, areia clara e ninguém lá em baixo. Fica para quem olha de cima, da falésia.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #CostaAlentejana #PraiasSecretas"
   }
  },
  {
@@ -978,10 +984,10 @@
  },
  {
   "data": "2027-01-11",
-  "reel_url": "https://waste2arte.netlify.app/lugar-media/2027-01-11-reel.mp4",
-  "titulo_reel": "Praia sem nome",
-  "legenda_reel": {
-   "casasdailha.portocovo": "Há uma praia que não vem nos mapas.\n\nSem nome e sem caminho, entre a vila de Porto Covo e a Praia do Espingardeiro. Rochedos de pé, areia clara e ninguém lá em baixo. Fica para quem olha de cima, da falésia.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #CostaAlentejana #PraiasSecretas"
+  "post2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-20-post2.jpg",
+  "story2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-20-story2.mp4",
+  "legenda_post2": {
+   "casasdailha.portocovo": "Há quem venha para aqui só para ficar.\n\nEncostado ao Farol de Porto Covo, com o mar inteiro à frente e nada para fazer. É talvez o melhor sítio da vila para não ter pressa.\n\nGuarda para a tua próxima escapada.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #FarolDePortoCovo #AlentejoLitoral #CostaAlentejana"
   }
  },
  {
@@ -995,10 +1001,10 @@
  },
  {
   "data": "2027-01-13",
-  "post2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-13-post2.jpg",
-  "story2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-13-story2.mp4",
+  "post2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-06-post2.jpg",
+  "story2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-06-story2.mp4",
   "legenda_post2": {
-   "casasdailha.portocovo": "Um marco na falésia e a praia lá em baixo.\n\nA praia sem nome de Porto Covo vista do caminho da falésia, com Sines ao fundo. Não tem acesso; a melhor vista é mesmo esta.\n\nGuarda para o teu próximo passeio à beira-mar.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #CostaAlentejana #PraiasSecretas"
+   "casasdailha.portocovo": "Contra o sol, a praia fica em silêncio.\n\nA Praia do Espingardeiro a meio da manhã, com a falésia ainda à sombra e a vila de Porto Covo lá em cima.\n\nGuarda para a tua próxima escapada.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaDoEspingardeiro #CostaAlentejana"
   }
  },
  {
@@ -1012,32 +1018,26 @@
  },
  {
   "data": "2027-01-16",
-  "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-16-post1.jpg",
-  "post1_carrossel": [
-   "https://waste2arte.netlify.app/lugar-media/2027-01-16-carrossel-1.jpg",
-   "https://waste2arte.netlify.app/lugar-media/2027-01-16-carrossel-2.jpg",
-   "https://waste2arte.netlify.app/lugar-media/2027-01-16-carrossel-3.jpg",
-   "https://waste2arte.netlify.app/lugar-media/2027-01-16-carrossel-4.jpg"
-  ],
-  "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-16-story1.mp4",
-  "legenda_post1": {
-   "casasdailha.portocovo": "Às riscas, à beira da falésia, de frente para o mar.\n\nO Farol de Porto Covo é pequeno como a vila que guarda: vermelho e branco, sozinho na ponta da falésia, com as dunas atrás e a Ilha do Pessegueiro a sul. Chega-se a pé, em dois minutos, e fica-se muito mais do que isso.\n\nDesliza para ver; no fim está o mapa.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #FarolDePortoCovo #AlentejoLitoral #CostaAlentejana"
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2026-12-28-reel.mp4",
+  "titulo_reel": "O banco",
+  "legenda_reel": {
+   "casasdailha.portocovo": "Há um caminho de terra que acaba num banco branco.\n\nSenta-te. O mar faz o resto.\n\nPraia Grande, Porto Covo, a 5 minutos das Casas da Ilha.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
   }
  },
  {
   "data": "2027-01-18",
-  "reel_url": "https://waste2arte.netlify.app/lugar-media/2027-01-18-reel.mp4",
-  "titulo_reel": "Farol de Porto Covo",
-  "legenda_reel": {
-   "casasdailha.portocovo": "Cá em baixo, o mar não descansa. Lá em cima, o farol não se mexe.\n\nO Farol de Porto Covo, vermelho e branco contra o azul, na ponta da falésia. Ao fundo, a Ilha do Pessegueiro.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #FarolDePortoCovo #AlentejoLitoral #CostaAlentejana"
+  "post2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-13-post2.jpg",
+  "story2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-13-story2.mp4",
+  "legenda_post2": {
+   "casasdailha.portocovo": "Um marco na falésia e a praia lá em baixo.\n\nA praia sem nome de Porto Covo vista do caminho da falésia, com Sines ao fundo. Não tem acesso; a melhor vista é mesmo esta.\n\nGuarda para o teu próximo passeio à beira-mar.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #CostaAlentejana #PraiasSecretas"
   }
  },
  {
   "data": "2027-01-20",
-  "post2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-20-post2.jpg",
-  "story2_url": "https://waste2arte.netlify.app/lugar-media/2027-01-20-story2.mp4",
-  "legenda_post2": {
-   "casasdailha.portocovo": "Há quem venha para aqui só para ficar.\n\nEncostado ao Farol de Porto Covo, com o mar inteiro à frente e nada para fazer. É talvez o melhor sítio da vila para não ter pressa.\n\nGuarda para a tua próxima escapada.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #FarolDePortoCovo #AlentejoLitoral #CostaAlentejana"
+  "post1_url": "https://waste2arte.netlify.app/lugar-media/2026-12-30-post1.jpg",
+  "story1_url": "https://waste2arte.netlify.app/lugar-media/2026-12-30-story1.mp4",
+  "legenda_post1": {
+   "casasdailha.portocovo": "Está escrito à entrada da praia.\n\nPorto, coração, Covo: as letras que recebem quem chega à Praia Grande. A foto da praxe tira-se aqui; o resto do dia passa-se lá em baixo, na areia.\n\n@lugardeportocovo · @casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #PraiaGrande #CostaAlentejana"
   }
  }
 ]

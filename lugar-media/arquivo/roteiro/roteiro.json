@@ -22,22 +22,22 @@
      "titulo": "Praia Grande"
     },
     {
-     "data": "2026-12-23",
+     "data": "2026-12-28",
      "tipo": "reel",
      "titulo": "Praia Grande"
     },
     {
-     "data": "2026-12-26",
+     "data": "2027-01-06",
      "tipo": "post",
      "titulo": "O banco branco"
     },
     {
-     "data": "2026-12-28",
+     "data": "2027-01-16",
      "tipo": "reel",
      "titulo": "O banco"
     },
     {
-     "data": "2026-12-30",
+     "data": "2027-01-20",
      "tipo": "post",
      "titulo": "Letras Porto Covo"
     }
@@ -59,7 +59,7 @@
    "mapa": "lugar-media/arquivo/roteiro/post-mapa-espingardeiro.jpg",
    "publicacoes": [
     {
-     "data": "2027-01-02",
+     "data": "2026-12-26",
      "tipo": "carrossel + mapa",
      "titulo": "Praia do Espingardeiro"
     },
@@ -69,7 +69,7 @@
      "titulo": "Praia do Espingardeiro"
     },
     {
-     "data": "2027-01-06",
+     "data": "2027-01-13",
      "tipo": "post",
      "titulo": "Contraluz"
     }
@@ -93,17 +93,17 @@
    "mapa": "lugar-media/arquivo/roteiro/post-mapa-sem-nome.jpg",
    "publicacoes": [
     {
-     "data": "2027-01-09",
+     "data": "2026-12-30",
      "tipo": "carrossel + mapa",
      "titulo": "Praia sem nome"
     },
     {
-     "data": "2027-01-11",
+     "data": "2027-01-09",
      "tipo": "reel",
      "titulo": "Praia sem nome"
     },
     {
-     "data": "2027-01-13",
+     "data": "2027-01-18",
      "tipo": "post",
      "titulo": "O marco"
     }
@@ -169,17 +169,17 @@
    "mapa": "lugar-media/arquivo/roteiro/post-mapa-farol.jpg",
    "publicacoes": [
     {
-     "data": "2027-01-16",
+     "data": "2026-12-23",
      "tipo": "carrossel + mapa",
      "titulo": "Farol de Porto Covo"
     },
     {
-     "data": "2027-01-18",
+     "data": "2027-01-02",
      "tipo": "reel",
      "titulo": "Farol de Porto Covo"
     },
     {
-     "data": "2027-01-20",
+     "data": "2027-01-11",
      "tipo": "post",
      "titulo": "Ficar"
     }
@@ -208,6 +208,7 @@
   "Cada série de praia leva um cartão «Onde fica» com mapa OpenStreetMap (crédito © OpenStreetMap).",
   "Fotos de sítios por identificar: usar em posts poéticos sobre Porto Covo, intercalados nos dias livres ou quando não houver mais nada (António, 11/12/2026).",
   "Passadiços, escadas e caminhos: título «Caminhos», textos mais filosóficos ligados ao Trilho dos Pescadores, ao parque natural, à natureza e à beleza (António, 11/12/2026).",
-  "O farol/farolim da vila chama-se nas publicações «Farol de Porto Covo» (António, 11/12/2026)."
+  "O farol/farolim da vila chama-se nas publicações «Farol de Porto Covo» (António, 11/12/2026).",
+  "Misturar os temas: nunca uma série toda seguida do mesmo sítio; alternar farol, praia, campo, receita, caminhos (António, 11/12/2026). Os ficheiros mantêm a data original no nome."
  ]
 }
