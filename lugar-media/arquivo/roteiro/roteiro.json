@@ -225,6 +225,29 @@
    ]
   },
   {
+   "id": "passadico-trilho-sul",
+   "nome": "Passadiço do Trilho dos Pescadores (sul de Porto Covo)",
+   "localidade": "Porto Covo, Sines",
+   "onde_fica": "Início do trilho depois de Porto Covo, antes de chegar à Ilha do Pessegueiro (António, 11/12/2026).",
+   "notas": [
+    "Passadiço de madeira sobre as dunas, com miradouro de corrimão no fim e a Ilha do Pessegueiro em frente.",
+    "Placa «Proteção Costeira»: obra de reposição do ambiente natural e proteção dos sistemas dunares e arribas do Sudoeste Alentejano e Costa Vicentina (troço Porto Covo Sul), cofinanciada pela União Europeia."
+   ],
+   "arquivo": "lugar-media/arquivo/trilho-passadico-sul-2026-12-11/",
+   "publicacoes": [
+    {
+     "data": "2027-01-21",
+     "tipo": "reel Caminhos",
+     "titulo": "O passadiço"
+    },
+    {
+     "data": "2027-01-26",
+     "tipo": "post Caminhos",
+     "titulo": "Não deixar marca"
+    }
+   ]
+  },
+  {
    "id": "forte-do-pessegueiro",
    "nome": "Forte da Ilha do Pessegueiro (forte de terra)",
    "localidade": "Porto Covo, Sines",
