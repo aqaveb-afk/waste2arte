@@ -2,6 +2,33 @@
  "nota": "Ficha de lugares para o roteiro/livro que o António quer fazer mais tarde com tudo o que se publica (pedido de 11/12/2026). Acrescentar um lugar sempre que se publicar uma série nova; guardar nome, coordenadas, onde fica, material em arquivo e publicações.",
  "lugares": [
   {
+   "id": "praia-da-cerca-nova",
+   "nome": "Praia da Cerca Nova",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.859485,
+    -8.79397
+   ],
+   "onde_fica": "A norte da vila, logo depois da Praia Grande.",
+   "notas": [
+    "Areal largo com rochedos; passadiço novo de madeira por cima da falésia (placa «Arribas instáveis»); vê-se o farol para sul."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-da-cerca-nova-2026-12-12/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-cerca-nova.jpg",
+   "publicacoes": [
+    {
+     "data": "2027-01-27",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia da Cerca Nova"
+    },
+    {
+     "data": "2027-02-01",
+     "tipo": "reel",
+     "titulo": "Praia da Cerca Nova"
+    }
+   ]
+  },
+  {
    "id": "praia-grande",
    "nome": "Praia Grande",
    "localidade": "Porto Covo, Sines",

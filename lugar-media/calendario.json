@@ -1142,6 +1142,19 @@
   }
  },
  {
+  "data": "2027-01-27",
+  "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-27-post1.jpg",
+  "post1_carrossel": [
+   "https://waste2arte.netlify.app/lugar-media/2027-01-27-carrossel-1.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-27-carrossel-2.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-27-carrossel-3.jpg"
+  ],
+  "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-27-story1.mp4",
+  "legenda_post1": {
+   "casasdailha.portocovo": "Um areal largo, visto do passadiço novo.\n\nA Praia da Cerca Nova fica a norte de Porto Covo, logo depois da Praia Grande. Tem um passadiço de madeira por cima da falésia, por onde passa quem faz o Trilho dos Pescadores, e um areal enorme lá em baixo, com rochedos a cortar as ondas.\n\nDesliza para ver; no fim está o mapa.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail)\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #Alentejo #TrilhoDosPescadores #FishermensTrail #RotaVicentina #PraiaDaCercaNova #CostaAlentejana"
+  }
+ },
+ {
   "data": "2027-01-28",
   "reel_url": "https://waste2arte.netlify.app/lugar-media/2027-01-28-reel.mp4",
   "titulo_reel": "Praia da Engardaceira",
@@ -1162,6 +1175,14 @@
   "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-30-story1.mp4",
   "legenda_post1": {
    "casasdailha.portocovo": "Alguém passou aqui antes de ti.\n\nE antes dele, outro. E outro. Um trilho é isto: seguir as pegadas de quem não conhecemos, na areia de Porto Covo, sem saber de onde vinham nem para onde iam. Cada passo fica um instante; depois o vento leva.\n\nNo meio do nada, com tudo à volta: o mar, a falésia e a Ilha do Pessegueiro ao fundo. É assim o Trilho dos Pescadores em Porto Covo, no Alentejo.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail)\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #TrilhoDosPescadores #RotaVicentina #CostaVicentina #Pegadas #Caminhar #Alentejo #FishermensTrail"
+  }
+ },
+ {
+  "data": "2027-02-01",
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2027-02-01-reel.mp4",
+  "titulo_reel": "Praia da Cerca Nova",
+  "legenda_reel": {
+   "casasdailha.portocovo": "Areia a perder de vista e ninguém.\n\nÉ assim o inverno em Porto Covo, no Alentejo. A Praia da Cerca Nova, a norte da vila, vista do Trilho dos Pescadores.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail)\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #Alentejo #TrilhoDosPescadores #FishermensTrail #RotaVicentina #PraiaDaCercaNova #CostaAlentejana"
   }
  }
 ]
