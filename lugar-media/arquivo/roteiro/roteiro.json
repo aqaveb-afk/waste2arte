@@ -12,7 +12,9 @@
    "onde_fica": "A norte de Porto Covo, a caminho de Sines, depois do Cerro da Águia (posição do OpenStreetMap; pin do António por ler).",
    "notas": [
     "«Uma das praias mais bonitas de Porto Covo» (António, 12/12/2026).",
-    "Entrada sul por escada de madeira; enseada de areia clara entre falésias em camadas; água transparente; vê-se Sines."
+    "Entrada sul por escada de madeira; enseada de areia clara entre falésias em camadas; água transparente; vê-se Sines.",
+    "Duas entradas: sul (escada de madeira para a enseada) e norte (escada com banco, rochas em lâminas, areal largo).",
+    "Placa de azulejo: «Praia da Samoqueira (O nome do \"Monte\" existente no cimo da Praia)»."
    ],
    "arquivo": "lugar-media/arquivo/praia-da-samoqueira-2026-12-12/",
    "mapa": "lugar-media/arquivo/roteiro/post-mapa-samoqueira.jpg",
@@ -26,6 +28,11 @@
      "data": "2027-02-09",
      "tipo": "reel",
      "titulo": "Praia da Samoqueira"
+    },
+    {
+     "data": "2027-02-11",
+     "tipo": "carrossel",
+     "titulo": "Entrada norte"
     }
    ]
   },
