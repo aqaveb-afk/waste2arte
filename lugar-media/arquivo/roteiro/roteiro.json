@@ -11,7 +11,8 @@
    ],
    "onde_fica": "A norte de Porto Covo, depois da Praia da Cerca Nova (posição do OpenStreetMap; pin do António por ler).",
    "notas": [
-    "Enseada pequena de areia clara fechada entre falésias douradas; rochas em lâminas com água transparente; vê-se Sines para norte."
+    "Praia com entrada por escada de madeira nova; placa «Queda de blocos» no topo; areia abrigada entre falésias; rochas em lâminas com água transparente; vê-se Sines para norte.",
+    "Ao lado há uma enseada pequena fechada entre falésias que só se alcança com a maré vazia: «é segredo» (António, 12/12/2026). Publicar sem mapa e sem indicações de acesso."
    ],
    "arquivo": "lugar-media/arquivo/praia-do-cerro-da-aguia-2026-12-12/",
    "mapa": "lugar-media/arquivo/roteiro/post-mapa-cerro-da-aguia.jpg",
@@ -19,12 +20,22 @@
     {
      "data": "2027-01-29",
      "tipo": "carrossel + mapa",
-     "titulo": "Praia do Cerro da Águia"
+     "titulo": "A entrada"
     },
     {
      "data": "2027-02-03",
      "tipo": "reel",
-     "titulo": "Praia do Cerro da Águia"
+     "titulo": "A entrada"
+    },
+    {
+     "data": "2027-02-05",
+     "tipo": "post",
+     "titulo": "É segredo"
+    },
+    {
+     "data": "2027-02-07",
+     "tipo": "reel",
+     "titulo": "As rochas"
     }
    ]
   },
