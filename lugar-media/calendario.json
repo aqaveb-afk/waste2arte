@@ -1199,11 +1199,24 @@
   }
  },
  {
+  "data": "2027-02-02",
+  "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-02-02-post1.jpg",
+  "post1_carrossel": [
+   "https://waste2arte.netlify.app/lugar-media/2027-02-02-carrossel-1.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-02-02-carrossel-2.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-02-02-carrossel-3.jpg"
+  ],
+  "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-02-02-story1.mp4",
+  "legenda_post1": {
+   "casasdailha.portocovo": "Uma das praias mais bonitas de Porto Covo.\n\nA Praia da Samoqueira fica a norte da vila, a caminho de Sines, mesmo no Trilho dos Pescadores. Pela entrada sul desce-se por uma escada de madeira até uma enseada de areia clara, com falésias em camadas e uma piscina de água transparente quando a maré deixa.\n\nDesliza para ver; no fim está o mapa.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail)\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #Alentejo #TrilhoDosPescadores #FishermensTrail #RotaVicentina #PraiaDaSamoqueira #CostaAlentejana"
+  }
+ },
+ {
   "data": "2027-02-03",
   "reel_url": "https://waste2arte.netlify.app/lugar-media/2027-02-03-reel.mp4",
   "titulo_reel": "Praia do Cerro da Águia",
   "legenda_reel": {
-   "casasdailha.portocovo": "A norte de Porto Covo, o mar bate nas rochas. E logo ao lado, uma praia abrigada.\n\nAreia lisa, falésia à volta e uma escada de madeira que te leva lá abaixo. É a Praia do Cerro da Águia, no Trilho dos Pescadores, no Alentejo.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail)\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #Alentejo #TrilhoDosPescadores #FishermensTrail #RotaVicentina #PraiaDoCerroDaAguia #CostaAlentejana"
+   "casasdailha.portocovo": "A norte de Porto Covo, o mar bate nas rochas. E logo ao lado, uma praia abrigada.\n\nÁgua clara entre as rochas, Sines ao fundo e uma escada de madeira que te leva lá abaixo. É a Praia do Cerro da Águia, no Trilho dos Pescadores, no Alentejo.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail)\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #Alentejo #TrilhoDosPescadores #FishermensTrail #RotaVicentina #PraiaDoCerroDaAguia #CostaAlentejana"
   }
  },
  {
@@ -1220,6 +1233,14 @@
   "titulo_reel": "Cerro da Águia, as rochas",
   "legenda_reel": {
    "casasdailha.portocovo": "Rocha em lâminas, e Sines lá ao fundo.\n\nNa Praia do Cerro da Águia, a norte de Porto Covo, a água entra devagar entre as rochas e fica transparente. Mais um canto do Trilho dos Pescadores, no Alentejo.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail)\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #Alentejo #TrilhoDosPescadores #FishermensTrail #RotaVicentina #PraiaDoCerroDaAguia #CostaAlentejana"
+  }
+ },
+ {
+  "data": "2027-02-09",
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2027-02-09-reel.mp4",
+  "titulo_reel": "Praia da Samoqueira",
+  "legenda_reel": {
+   "casasdailha.portocovo": "O mar chega em linhas brancas.\n\nRochas, água verde e Sines ao fundo; e depois a areia, escondida entre falésias. A Praia da Samoqueira é uma das mais bonitas de Porto Covo, no Alentejo, e fica mesmo no Trilho dos Pescadores.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail)\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #Alentejo #TrilhoDosPescadores #FishermensTrail #RotaVicentina #PraiaDaSamoqueira #CostaAlentejana"
   }
  }
 ]

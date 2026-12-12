@@ -2,6 +2,34 @@
  "nota": "Ficha de lugares para o roteiro/livro que o António quer fazer mais tarde com tudo o que se publica (pedido de 11/12/2026). Acrescentar um lugar sempre que se publicar uma série nova; guardar nome, coordenadas, onde fica, material em arquivo e publicações.",
  "lugares": [
   {
+   "id": "praia-da-samoqueira",
+   "nome": "Praia da Samoqueira",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.867421,
+    -8.7932718
+   ],
+   "onde_fica": "A norte de Porto Covo, a caminho de Sines, depois do Cerro da Águia (posição do OpenStreetMap; pin do António por ler).",
+   "notas": [
+    "«Uma das praias mais bonitas de Porto Covo» (António, 12/12/2026).",
+    "Entrada sul por escada de madeira; enseada de areia clara entre falésias em camadas; água transparente; vê-se Sines."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-da-samoqueira-2026-12-12/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-samoqueira.jpg",
+   "publicacoes": [
+    {
+     "data": "2027-02-02",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia da Samoqueira"
+    },
+    {
+     "data": "2027-02-09",
+     "tipo": "reel",
+     "titulo": "Praia da Samoqueira"
+    }
+   ]
+  },
+  {
    "id": "praia-do-cerro-da-aguia",
    "nome": "Praia do Cerro da Águia",
    "localidade": "Porto Covo, Sines",
@@ -390,7 +418,8 @@
   "Misturar os temas: nunca uma série toda seguida do mesmo sítio; alternar farol, praia, campo, receita, caminhos (António, 11/12/2026). Os ficheiros mantêm a data original no nome.",
   "Nunca repetir fotos: cada foto entra numa só peça, e fotos quase iguais (mesmo enquadramento) contam como a mesma; reels de um sítio não reutilizam fotos do carrossel (António, 11/12/2026).",
   "O Instagram @lugardeportocovo deixou de existir (António, 11/12/2026): usar só @casasdailha.portocovo nas legendas e no cartão final dos reels.",
-  "SEO (António, 11/12/2026): todas as legendas levam «Trilho dos Pescadores», «Fishermen's Trail», «Alentejo» e «Porto Covo» (linha 📍 + hashtags), para captar quem anda a fazer o trilho."
+  "SEO (António, 11/12/2026): todas as legendas levam «Trilho dos Pescadores», «Fishermen's Trail», «Alentejo» e «Porto Covo» (linha 📍 + hashtags), para captar quem anda a fazer o trilho.",
+  "REGRA (António, 12/12/2026): na mesma peça nunca entram duas imagens muito parecidas; fica só uma, e entre as parecidas escolhe-se sempre a que tem mais mar."
  ],
  "receitas": [
   {
