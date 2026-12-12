@@ -1163,6 +1163,18 @@
   }
  },
  {
+  "data": "2027-01-29",
+  "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-29-post1.jpg",
+  "post1_carrossel": [
+   "https://waste2arte.netlify.app/lugar-media/2027-01-29-carrossel-1.jpg",
+   "https://waste2arte.netlify.app/lugar-media/2027-01-29-carrossel-2.jpg"
+  ],
+  "story1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-29-story1.mp4",
+  "legenda_post1": {
+   "casasdailha.portocovo": "Uma enseada pequena, fechada entre falésias.\n\nA Praia do Cerro da Águia fica a norte de Porto Covo, depois da Cerca Nova, mesmo à beira do Trilho dos Pescadores. É uma concha de areia clara com a rocha dourada à volta, daquelas que se descobrem a andar a pé pela costa do Alentejo.\n\nDesliza para ver o mapa.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail)\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #Alentejo #TrilhoDosPescadores #FishermensTrail #RotaVicentina #PraiaDoCerroDaAguia #CostaAlentejana"
+  }
+ },
+ {
   "data": "2027-01-30",
   "post1_url": "https://waste2arte.netlify.app/lugar-media/2027-01-30-post1.jpg",
   "post1_carrossel": [
@@ -1183,6 +1195,14 @@
   "titulo_reel": "Praia da Cerca Nova",
   "legenda_reel": {
    "casasdailha.portocovo": "Areia a perder de vista e ninguém.\n\nÉ assim o inverno em Porto Covo, no Alentejo. A Praia da Cerca Nova, a norte da vila, vista do Trilho dos Pescadores.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail)\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #Alentejo #TrilhoDosPescadores #FishermensTrail #RotaVicentina #PraiaDaCercaNova #CostaAlentejana"
+  }
+ },
+ {
+  "data": "2027-02-03",
+  "reel_url": "https://waste2arte.netlify.app/lugar-media/2027-02-03-reel.mp4",
+  "titulo_reel": "Praia do Cerro da Águia",
+  "legenda_reel": {
+   "casasdailha.portocovo": "Rocha em lâminas, e Sines lá ao fundo.\n\nNa Praia do Cerro da Águia, a norte de Porto Covo, a água entra devagar entre as rochas e fica transparente. Mais um canto do Trilho dos Pescadores, no Alentejo.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail)\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #Alentejo #TrilhoDosPescadores #FishermensTrail #RotaVicentina #PraiaDoCerroDaAguia #CostaAlentejana"
   }
  }
 ]

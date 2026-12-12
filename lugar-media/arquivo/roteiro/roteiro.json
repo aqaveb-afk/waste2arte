@@ -2,6 +2,33 @@
  "nota": "Ficha de lugares para o roteiro/livro que o António quer fazer mais tarde com tudo o que se publica (pedido de 11/12/2026). Acrescentar um lugar sempre que se publicar uma série nova; guardar nome, coordenadas, onde fica, material em arquivo e publicações.",
  "lugares": [
   {
+   "id": "praia-do-cerro-da-aguia",
+   "nome": "Praia do Cerro da Águia",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.8624536,
+    -8.7938186
+   ],
+   "onde_fica": "A norte de Porto Covo, depois da Praia da Cerca Nova (posição do OpenStreetMap; pin do António por ler).",
+   "notas": [
+    "Enseada pequena de areia clara fechada entre falésias douradas; rochas em lâminas com água transparente; vê-se Sines para norte."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-do-cerro-da-aguia-2026-12-12/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-cerro-da-aguia.jpg",
+   "publicacoes": [
+    {
+     "data": "2027-01-29",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia do Cerro da Águia"
+    },
+    {
+     "data": "2027-02-03",
+     "tipo": "reel",
+     "titulo": "Praia do Cerro da Águia"
+    }
+   ]
+  },
+  {
    "id": "praia-da-cerca-nova",
    "nome": "Praia da Cerca Nova",
    "localidade": "Porto Covo, Sines",
