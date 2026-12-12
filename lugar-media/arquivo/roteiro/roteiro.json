@@ -282,6 +282,23 @@
    ]
   },
   {
+   "id": "recantos-trilho-pessegueiro",
+   "nome": "Cantos e recantos do Trilho dos Pescadores",
+   "localidade": "Porto Covo, Sines",
+   "onde_fica": "Bem próximo da praia da Ilha do Pessegueiro (António, 12/12/2026); pin por ler.",
+   "notas": [
+    "Fenda estreita na rocha escura por onde o mar entra em espuma."
+   ],
+   "arquivo": "lugar-media/arquivo/recantos-trilho-pessegueiro-2026-12-12/",
+   "publicacoes": [
+    {
+     "data": "2027-01-25",
+     "tipo": "reel",
+     "titulo": "Cantos e recantos"
+    }
+   ]
+  },
+  {
    "id": "forte-do-pessegueiro",
    "nome": "Forte da Ilha do Pessegueiro (forte de terra)",
    "localidade": "Porto Covo, Sines",
