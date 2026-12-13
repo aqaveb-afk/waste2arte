@@ -414,6 +414,34 @@
           "titulo": "Forte do Pessegueiro"
         }
       ]
+    },
+    {
+      "id": "praia-dos-aivados",
+      "nome": "Praia dos Aivados (vista norte)",
+      "localidade": "a sul de Porto Covo (Odemira, segundo o OpenStreetMap)",
+      "coordenadas": [
+        37.8099571,
+        -8.7956516
+      ],
+      "onde_fica": "A sul da Ilha do Pessegueiro, no Trilho dos Pescadores entre Porto Covo e Vila Nova de Milfontes.",
+      "notas": [
+        "Material do António de 13/12/2026: pôr do sol com lua, rocha escura e poças de maré.",
+        "Pin do Google por ler; posição do OpenStreetMap."
+      ],
+      "mapa": "post-mapa-aivados.jpg",
+      "arquivo": "arquivo/praia-dos-aivados-2026-12-13/",
+      "publicacoes": [
+        {
+          "data": "2027-02-13",
+          "tipo": "carrossel + mapa",
+          "titulo": "Praia dos Aivados"
+        },
+        {
+          "data": "2027-02-15",
+          "tipo": "reel",
+          "titulo": "Praia dos Aivados"
+        }
+      ]
     }
   ],
   "estilo": [
@@ -427,7 +455,7 @@
     "O Instagram @lugardeportocovo deixou de existir (António, 11/12/2026): usar só @casasdailha.portocovo nas legendas e no cartão final dos reels.",
     "SEO (António, 11/12/2026): todas as legendas levam «Trilho dos Pescadores», «Fishermen's Trail», «Alentejo» e «Porto Covo» (linha 📍 + hashtags), para captar quem anda a fazer o trilho.",
     "REGRA (António, 12/12/2026): na mesma peça nunca entram duas imagens muito parecidas; fica só uma, e entre as parecidas escolhe-se sempre a que tem mais mar.",
-    "Música: piano motivacional, instrumental, do Pixabay, em todos os reels e stories (António, 13/12/2026). Faixa em uso: «Inspirational Piano» de AtlasAudio (Pixabay). Os vídeos da Casa Marginal ficam com o som original.",
+    "Música: piano instrumental motivacional do Pixabay (pesquisa «uplifting piano») em todos os reels e stories, a ir mudando de faixa de publicação para publicação (António, 13/12/2026). Rotação: Travel Piano (leberch), Uplifting Piano (AlexGrohl), Uplifting Piano (PaulYudin, duas faixas), Piano Uplift (leberch), Inspirational Piano (AtlasAudio). Os vídeos da Casa Marginal ficam com o som original.",
     "Stories: o rodapé diz @CASASDAILHA.PORTOCOVO (corrigido a 13/12/2026 em todas as stories por sair)."
   ],
   "receitas": [
