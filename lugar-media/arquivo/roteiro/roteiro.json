@@ -442,6 +442,32 @@
           "titulo": "Praia dos Aivados"
         }
       ]
+    },
+    {
+      "id": "praia-de-almograve",
+      "nome": "Praia de Almograve",
+      "localidade": "Longueira/Almograve, Odemira",
+      "coordenadas": [
+        37.6520474,
+        -8.8022301
+      ],
+      "onde_fica": "A sul de Vila Nova de Milfontes, no Trilho dos Pescadores.",
+      "notas": [
+        "Placa «Mar Limpo» (14/7/1991): lembra o acidente do navio-tanque Marão no porto de Sines, a 14/7/1989, e quem limpou a costa; Almograve foi a zona mais atingida (texto da placa).",
+        "Material do António de 21/12/2026. Pin do Google por ler; posição do OpenStreetMap."
+      ],
+      "mapa": "post-mapa-almograve.jpg",
+      "arquivo": "arquivo/praia-de-almograve-2026-12-21/",
+      "publicacoes": [
+        {
+          "tipo": "carrossel + mapa",
+          "titulo": "Praia de Almograve"
+        },
+        {
+          "tipo": "reel",
+          "titulo": "Praia de Almograve"
+        }
+      ]
     }
   ],
   "estilo": [
