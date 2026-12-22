@@ -1,0 +1,3 @@
+Filme de Natal 2026 — «Nas Casas da Ilha, vive-se e sente-se» (versão fechada pelo António a 22 dez 2026, 49 s)
+Ordem: trenó sobre a Ilha do Pessegueiro (abertura em ecrã inteiro) / crianças no ecrã / passagem mágica / garça no lago / cegonhas e vacas / passadiço / apanha de lixo na praia / oficina nas Casas da Ilha / aldeia à noite / casas vistas de cima / Pai Natal entre as casas / oliveira com quadros pequeninos de boias e pás / cartão final.
+filme2.py = guião e montagem; motor-filme.py = motor comum; enfeites.py = quadros pequeninos na oliveira; base/ = imagens reais usadas como ponto de partida dos planos de IA (HeyGen).
