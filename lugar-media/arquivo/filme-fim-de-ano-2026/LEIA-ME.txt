@@ -1,0 +1,7 @@
+Filme de fim de ano «Tudo de bom para 2027» — Casas da Ilha no Lugar de Porto Covo (pedido do António, 21-22 dez 2026)
+59 s, vertical. Sai como reel a 28 dez 2026 (Instagram + Facebook).
+História: a descoberta de um pequeno lugar, num território especial. Cenas: mar de Almograve (abertura com logo), mapa do Alentejo até Porto Covo / Ilha do Pessegueiro / Casas da Ilha, passadiço, Samoqueira, farol, vila ao anoitecer, mota 4, vacas, casas e lago, oliveira à noite, velas do Casão, rua das casas, três fotografias da exposição Waste 2 Arte, pôr do sol dos Aivados, cartão final.
+Regras que o António deu: filtro único em todas as imagens; sem cartões «Casas da Ilha» a meio; logo pequeno em círculo a meio da margem direita («maçaneta»: as Casas da Ilha como porta de entrada no território); abertura a ecrã inteiro com logo a 60 % e «Tudo de bom para 2027.»; sem «boas festas»; sem o nome do fotógrafo; Waste 2 Arte como causa para 2027.
+Música: peça instrumental original gerada no HeyGen (guitarra acústica), não é do Pixabay — exceção pedida pelo António para este filme.
+Por acertar: a posição das Casas da Ilha no mapa foi posta por aproximação (falta o pin).
+filme.py e mapa_filme.py refazem o filme (caminhos do ambiente de trabalho de 22/12/2026).
