@@ -1037,8 +1037,13 @@
   "post1_url": "https://waste2arte.netlify.app/lugar-media/l23-eira-brasas-post1.jpg",
   "story1_url": "https://waste2arte.netlify.app/lugar-media/l23-eira-brasas-story1.mp4",
   "legenda_post1": {
-   "casasdailha.portocovo": "Brasas acesas e o campo a perder de vista.\n\nNo Bar da Eira, nas Casas da Ilha, em Porto Covo, cozinha-se ao ar livre, ao lado de uma oliveira antiga. Cheira a lume, a sal e a Alentejo.\n\nUma boa razão para parar no fim de uma etapa do Trilho dos Pescadores.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail) · Alentejo Coast\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #CostaAlentejana #Alentejo #AlentejoCoast #TrilhoDosPescadores #FishermensTrail #RotaVicentina"
-  }
+   "casasdailha.portocovo": "Brasas acesas e o campo a perder de vista.\n\nNo Bar da Eira, nas Casas da Ilha, em Porto Covo, cozinha-se ao ar livre, ao lado de uma oliveira antiga. Cheira a lume, a sal e a Alentejo. Na paelheira, o almoço faz-se devagar; a carne é cortada à mão e vai direta para as brasas.\n\nDesliza para ver. Uma boa razão para parar no fim de uma etapa do Trilho dos Pescadores.\n\n📍 Porto Covo, Alentejo · Trilho dos Pescadores (Fishermen's Trail) · Alentejo Coast\n@casasdailha.portocovo\n\n#CasasDaIlha #PortoCovo #AlentejoLitoral #CostaAlentejana #Alentejo #AlentejoCoast #TrilhoDosPescadores #FishermensTrail #RotaVicentina"
+  },
+  "post1_carrossel": [
+   "https://waste2arte.netlify.app/lugar-media/l23-eira-brasas-carrossel-1.jpg",
+   "https://waste2arte.netlify.app/lugar-media/l23-eira-brasas-carrossel-2.jpg",
+   "https://waste2arte.netlify.app/lugar-media/l23-eira-brasas-carrossel-3.jpg"
+  ]
  },
  {
   "data": "2027-01-09",
