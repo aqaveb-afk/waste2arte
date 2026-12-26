@@ -1,506 +1,525 @@
 {
-  "nota": "Ficha de lugares para o roteiro/livro que o António quer fazer mais tarde com tudo o que se publica (pedido de 11/12/2026). Acrescentar um lugar sempre que se publicar uma série nova; guardar nome, coordenadas, onde fica, material em arquivo e publicações.",
-  "lugares": [
+ "nota": "Ficha de lugares para o roteiro/livro que o António quer fazer mais tarde com tudo o que se publica (pedido de 11/12/2026). Acrescentar um lugar sempre que se publicar uma série nova; guardar nome, coordenadas, onde fica, material em arquivo e publicações.",
+ "lugares": [
+  {
+   "id": "praia-da-samoqueira",
+   "nome": "Praia da Samoqueira",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.867421,
+    -8.7932718
+   ],
+   "onde_fica": "A norte de Porto Covo, a caminho de Sines, depois do Cerro da Águia (posição do OpenStreetMap; pin do António por ler).",
+   "notas": [
+    "«Uma das praias mais bonitas de Porto Covo» (António, 12/12/2026).",
+    "Entrada sul por escada de madeira; enseada de areia clara entre falésias em camadas; água transparente; vê-se Sines.",
+    "Duas entradas: sul (escada de madeira para a enseada) e norte (escada com banco, rochas em lâminas, areal largo).",
+    "Placa de azulejo: «Praia da Samoqueira (O nome do \"Monte\" existente no cimo da Praia)»."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-da-samoqueira-2026-12-12/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-samoqueira.jpg",
+   "publicacoes": [
     {
-      "id": "praia-da-samoqueira",
-      "nome": "Praia da Samoqueira",
-      "localidade": "Porto Covo, Sines",
-      "coordenadas": [
-        37.867421,
-        -8.7932718
-      ],
-      "onde_fica": "A norte de Porto Covo, a caminho de Sines, depois do Cerro da Águia (posição do OpenStreetMap; pin do António por ler).",
-      "notas": [
-        "«Uma das praias mais bonitas de Porto Covo» (António, 12/12/2026).",
-        "Entrada sul por escada de madeira; enseada de areia clara entre falésias em camadas; água transparente; vê-se Sines.",
-        "Duas entradas: sul (escada de madeira para a enseada) e norte (escada com banco, rochas em lâminas, areal largo).",
-        "Placa de azulejo: «Praia da Samoqueira (O nome do \"Monte\" existente no cimo da Praia)»."
-      ],
-      "arquivo": "lugar-media/arquivo/praia-da-samoqueira-2026-12-12/",
-      "mapa": "lugar-media/arquivo/roteiro/post-mapa-samoqueira.jpg",
-      "publicacoes": [
-        {
-          "data": "2027-02-02",
-          "tipo": "carrossel + mapa",
-          "titulo": "Praia da Samoqueira"
-        },
-        {
-          "data": "2027-02-09",
-          "tipo": "reel",
-          "titulo": "Praia da Samoqueira"
-        },
-        {
-          "data": "2027-02-11",
-          "tipo": "carrossel",
-          "titulo": "Entrada norte"
-        }
-      ]
+     "data": "2027-02-02",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia da Samoqueira"
     },
     {
-      "id": "praia-do-cerro-da-aguia",
-      "nome": "Praia do Cerro da Águia",
-      "localidade": "Porto Covo, Sines",
-      "coordenadas": [
-        37.8624536,
-        -8.7938186
-      ],
-      "onde_fica": "A norte de Porto Covo, depois da Praia da Cerca Nova (posição do OpenStreetMap; pin do António por ler).",
-      "notas": [
-        "Praia com entrada por escada de madeira nova; placa «Queda de blocos» no topo; areia abrigada entre falésias; rochas em lâminas com água transparente; vê-se Sines para norte.",
-        "Ao lado há uma enseada pequena fechada entre falésias que só se alcança com a maré vazia: «é segredo» (António, 12/12/2026). Publicar sem mapa e sem indicações de acesso."
-      ],
-      "arquivo": "lugar-media/arquivo/praia-do-cerro-da-aguia-2026-12-12/",
-      "mapa": "lugar-media/arquivo/roteiro/post-mapa-cerro-da-aguia.jpg",
-      "publicacoes": [
-        {
-          "data": "2027-01-29",
-          "tipo": "carrossel + mapa",
-          "titulo": "A entrada"
-        },
-        {
-          "data": "2027-02-03",
-          "tipo": "reel",
-          "titulo": "A entrada"
-        },
-        {
-          "data": "2027-02-05",
-          "tipo": "post",
-          "titulo": "É segredo"
-        },
-        {
-          "data": "2027-02-07",
-          "tipo": "reel",
-          "titulo": "As rochas"
-        }
-      ]
+     "data": "2027-02-09",
+     "tipo": "reel",
+     "titulo": "Praia da Samoqueira"
     },
     {
-      "id": "praia-da-cerca-nova",
-      "nome": "Praia da Cerca Nova",
-      "localidade": "Porto Covo, Sines",
-      "coordenadas": [
-        37.859485,
-        -8.79397
-      ],
-      "onde_fica": "A norte da vila, logo depois da Praia Grande.",
-      "notas": [
-        "Areal largo com rochedos; passadiço novo de madeira por cima da falésia (placa «Arribas instáveis»); vê-se o farol para sul."
-      ],
-      "arquivo": "lugar-media/arquivo/praia-da-cerca-nova-2026-12-12/",
-      "mapa": "lugar-media/arquivo/roteiro/post-mapa-cerca-nova.jpg",
-      "publicacoes": [
-        {
-          "data": "2027-01-27",
-          "tipo": "carrossel + mapa",
-          "titulo": "Praia da Cerca Nova"
-        },
-        {
-          "data": "2027-02-01",
-          "tipo": "reel",
-          "titulo": "Praia da Cerca Nova"
-        }
-      ]
-    },
-    {
-      "id": "praia-grande",
-      "nome": "Praia Grande",
-      "localidade": "Porto Covo, Sines",
-      "lat": 37.8572224,
-      "lon": -8.7936149,
-      "fonte_coordenadas": "OpenStreetMap",
-      "onde_fica": "Logo a norte da vila de Porto Covo. As letras «Porto ❤ Covo» estão no parque de estacionamento da praia (indicação do António).",
-      "notas": [
-        "Banco branco no alto da falésia, ao fim de um caminho de terra (pelas imagens; confirmar localização exata com o António).",
-        "Navios ao largo, a caminho do porto de Sines, visíveis da praia."
-      ],
-      "arquivo": "lugar-media/arquivo/praia-grande-2026-12-11/",
-      "mapa": "lugar-media/arquivo/roteiro/post-mapa-praia-grande.jpg",
-      "publicacoes": [
-        {
-          "data": "2026-12-21",
-          "tipo": "carrossel",
-          "titulo": "Praia Grande"
-        },
-        {
-          "data": "2026-12-28",
-          "tipo": "reel",
-          "titulo": "Praia Grande"
-        },
-        {
-          "data": "2027-01-06",
-          "tipo": "post",
-          "titulo": "O banco branco"
-        },
-        {
-          "data": "2027-01-16",
-          "tipo": "reel",
-          "titulo": "O banco"
-        },
-        {
-          "data": "2027-01-20",
-          "tipo": "post",
-          "titulo": "Letras Porto Covo"
-        }
-      ]
-    },
-    {
-      "id": "praia-do-espingardeiro",
-      "nome": "Praia do Espingardeiro",
-      "localidade": "Porto Covo, Sines",
-      "lat": 37.8550566,
-      "lon": -8.7938456,
-      "fonte_coordenadas": "OpenStreetMap; pino do António em 37.854936, -8.793947 (https://maps.app.goo.gl/mcpBKde8VBbkGbSD7)",
-      "onde_fica": "Entre a vila de Porto Covo e a Praia Grande.",
-      "notas": [
-        "Enseada de rocha escura em camadas e areia clara, por baixo da falésia; vê-se bem de cima (fotos e vídeos do António, 11/12/2026, confirmados por ele como sendo desta praia).",
-        "Do lado norte vê-se ao longe o banco branco da falésia e, ao fundo, Sines."
-      ],
-      "arquivo": "lugar-media/arquivo/praia-do-espingardeiro-2026-12-11/",
-      "mapa": "lugar-media/arquivo/roteiro/post-mapa-espingardeiro.jpg",
-      "publicacoes": [
-        {
-          "data": "2026-12-26",
-          "tipo": "carrossel + mapa",
-          "titulo": "Praia do Espingardeiro"
-        },
-        {
-          "data": "2027-01-04",
-          "tipo": "reel",
-          "titulo": "Praia do Espingardeiro"
-        },
-        {
-          "data": "2027-01-13",
-          "tipo": "post",
-          "titulo": "Contraluz"
-        }
-      ]
-    },
-    {
-      "id": "praia-sem-nome",
-      "nome": "Praia sem nome",
-      "localidade": "Porto Covo, Sines",
-      "coordenadas": [
-        37.853113,
-        -8.795031
-      ],
-      "onde_fica": "Na falésia, entre a vila de Porto Covo e a Praia do Espingardeiro.",
-      "notas": [
-        "Sem nome e sem acesso (palavras do António, 11/12/2026). Só se chega em marés grandes, pela praia do lado, a Praia dos Banhos (nome dado pelo António; no OpenStreetMap «Praia do Banho»).",
-        "Vê-se de cima, do caminho da falésia: enseada de areia clara, rochedos de pé, um marco de madeira no topo; Sines ao fundo.",
-        "Nas publicações não se indica forma de descer."
-      ],
-      "arquivo": "lugar-media/arquivo/praia-sem-nome-2026-12-11/",
-      "mapa": "lugar-media/arquivo/roteiro/post-mapa-sem-nome.jpg",
-      "publicacoes": [
-        {
-          "data": "2026-12-30",
-          "tipo": "carrossel + mapa",
-          "titulo": "Praia sem nome"
-        },
-        {
-          "data": "2027-01-09",
-          "tipo": "reel",
-          "titulo": "Praia sem nome"
-        },
-        {
-          "data": "2027-01-18",
-          "tipo": "post",
-          "titulo": "O marco"
-        }
-      ]
-    },
-    {
-      "id": "praia-dos-banhos",
-      "nome": "Praia dos Banhos",
-      "localidade": "Porto Covo, Sines",
-      "onde_fica": "Logo a sul da praia sem nome, antes da Praia da Gaivota e do farolim (posição pelo OpenStreetMap, que escreve «Praia do Banho»; o pin do António para esta praia ficou por ler).",
-      "notas": [
-        "Lote de 18 fotos e 2 vídeos enviado a 11/12/2026 com a legenda «praia dos banhos»: inclui farolim, banco branco, escadarias e rochedos. Por confirmar que fotos são de que sítio.",
-        "Costa da vila de norte para sul (OpenStreetMap): Praia Grande, Espingardeiro, praia sem nome, Praia do Banho, Praia da Gaivota, farolim, Praia Pequena, Praia dos Buizinhos."
-      ],
-      "arquivo": "lugar-media/arquivo/praia-dos-banhos-2026-12-11/",
-      "publicacoes": [
-        {
-          "data": "2026-12-24",
-          "tipo": "post poético",
-          "titulo": "gaivotas"
-        },
-        {
-          "data": "2026-12-27",
-          "tipo": "post poético",
-          "titulo": "vedacao"
-        },
-        {
-          "data": "2026-12-31",
-          "tipo": "post poético",
-          "titulo": "escadaria"
-        },
-        {
-          "data": "2027-01-03",
-          "tipo": "post poético",
-          "titulo": "turquesa"
-        },
-        {
-          "data": "2027-01-07",
-          "tipo": "post poético",
-          "titulo": "praia"
-        },
-        {
-          "data": "2027-01-10",
-          "tipo": "post poético",
-          "titulo": "escada"
-        }
-      ]
-    },
-    {
-      "id": "farol-de-porto-covo",
-      "nome": "Farol de Porto Covo",
-      "localidade": "Porto Covo, Sines",
-      "coordenadas": [
-        37.852035,
-        -8.797424
-      ],
-      "onde_fica": "Na ponta da falésia, a dois passos da vila, a sul da Praia dos Banhos.",
-      "notas": [
-        "Pequeno farol às riscas vermelhas e brancas; o António pediu que se chame «Farol de Porto Covo» (11/12/2026).",
-        "Vê-se a Ilha do Pessegueiro para sul; dunas e chorões à volta; ponto de paragem de quem passeia na falésia.",
-        "Bom ponto de vista: a falésia em frente, do outro lado da enseada, com a rebentação por baixo do farol."
-      ],
-      "arquivo": "lugar-media/arquivo/farol-de-porto-covo-2026-12-11/",
-      "mapa": "lugar-media/arquivo/roteiro/post-mapa-farol.jpg",
-      "publicacoes": [
-        {
-          "data": "2026-12-23",
-          "tipo": "carrossel + mapa",
-          "titulo": "Farol de Porto Covo"
-        },
-        {
-          "data": "2027-01-02",
-          "tipo": "reel",
-          "titulo": "Farol de Porto Covo"
-        },
-        {
-          "data": "2027-01-11",
-          "tipo": "post",
-          "titulo": "Ficar"
-        },
-        {
-          "data": "2027-01-17",
-          "tipo": "post",
-          "titulo": "A falésia aguenta"
-        },
-        {
-          "data": "2027-01-22",
-          "tipo": "reel",
-          "titulo": "O farol, de longe"
-        }
-      ]
-    },
-    {
-      "id": "praia-dos-buizinhos",
-      "nome": "Praia dos Buizinhos",
-      "localidade": "Porto Covo, Sines",
-      "coordenadas": [
-        37.8496749,
-        -8.7955809
-      ],
-      "onde_fica": "No fim da vila, a caminho do porto de pesca; desce-se por uma escada de madeira.",
-      "notas": [
-        "Placa de azulejo no local: «Porque nas suas areias existem muitos búzios com os quais se fazem peças de artesanato».",
-        "Enseada pequena de areia entre falésias; para sul vê-se a Ilha do Pessegueiro."
-      ],
-      "arquivo": "lugar-media/arquivo/praia-dos-buizinhos-2026-12-11/",
-      "mapa": "lugar-media/arquivo/roteiro/post-mapa-buizinhos.jpg",
-      "publicacoes": [
-        {
-          "data": "2027-01-14",
-          "tipo": "carrossel + mapa",
-          "titulo": "Praia dos Buizinhos"
-        },
-        {
-          "data": "2027-01-24",
-          "tipo": "post Caminhos",
-          "titulo": "A escada"
-        }
-      ]
-    },
-    {
-      "id": "passadico-trilho-sul",
-      "nome": "Passadiço do Trilho dos Pescadores (sul de Porto Covo)",
-      "localidade": "Porto Covo, Sines",
-      "onde_fica": "Início do trilho depois de Porto Covo, antes de chegar à Ilha do Pessegueiro (António, 11/12/2026).",
-      "notas": [
-        "Passadiço de madeira sobre as dunas, com miradouro de corrimão no fim e a Ilha do Pessegueiro em frente.",
-        "Placa «Proteção Costeira»: obra de reposição do ambiente natural e proteção dos sistemas dunares e arribas do Sudoeste Alentejano e Costa Vicentina (troço Porto Covo Sul), cofinanciada pela União Europeia.",
-        "Pegadas no trilho: «seguir as pegadas, no meio do nada com tudo à volta» (António, 11/12/2026). Arquivo em lugar-media/arquivo/pegadas-no-trilho-2026-12-11/."
-      ],
-      "arquivo": "lugar-media/arquivo/trilho-passadico-sul-2026-12-11/",
-      "publicacoes": [
-        {
-          "data": "2027-01-21",
-          "tipo": "reel Caminhos",
-          "titulo": "O passadiço"
-        },
-        {
-          "data": "2027-01-26",
-          "tipo": "post Caminhos",
-          "titulo": "Não deixar marca"
-        },
-        {
-          "data": "2027-01-30",
-          "tipo": "carrossel",
-          "titulo": "Pegadas"
-        }
-      ]
-    },
-    {
-      "id": "praia-da-engardaceira",
-      "nome": "Praia da Engardaceira",
-      "localidade": "Porto Covo, Sines",
-      "coordenadas": [
-        37.846413,
-        -8.792951
-      ],
-      "onde_fica": "A sul da vila, depois do porto de pesca, a caminho da Ilha do Pessegueiro; o passadiço do trilho passa por cima.",
-      "notas": [
-        "Nome por confirmar: o António escreveu «engraçadeira»; o OpenStreetMap regista «Engardaceira» neste ponto.",
-        "Enseada abrigada de areia e seixo, falésia dourada, água muito clara."
-      ],
-      "arquivo": "lugar-media/arquivo/praia-da-engardaceira-2026-12-11/",
-      "mapa": "lugar-media/arquivo/roteiro/post-mapa-engardaceira.jpg",
-      "publicacoes": [
-        {
-          "data": "2027-01-23",
-          "tipo": "carrossel + mapa",
-          "titulo": "Praia da Engardaceira"
-        },
-        {
-          "data": "2027-01-28",
-          "tipo": "reel",
-          "titulo": "Praia da Engardaceira"
-        }
-      ]
-    },
-    {
-      "id": "recantos-trilho-pessegueiro",
-      "nome": "Cantos e recantos do Trilho dos Pescadores",
-      "localidade": "Porto Covo, Sines",
-      "onde_fica": "Bem próximo da praia da Ilha do Pessegueiro (António, 12/12/2026); pin por ler.",
-      "notas": [
-        "Fenda estreita na rocha escura por onde o mar entra em espuma."
-      ],
-      "arquivo": "lugar-media/arquivo/recantos-trilho-pessegueiro-2026-12-12/",
-      "publicacoes": [
-        {
-          "data": "2027-01-25",
-          "tipo": "reel",
-          "titulo": "Cantos e recantos"
-        }
-      ]
-    },
-    {
-      "id": "forte-do-pessegueiro",
-      "nome": "Forte da Ilha do Pessegueiro (forte de terra)",
-      "localidade": "Porto Covo, Sines",
-      "onde_fica": "A 5 minutos das Casas da Ilha, em frente à Ilha do Pessegueiro.",
-      "notas": [
-        "Construção iniciada em 1588, projeto de Filippo Terzi; em 1590 começa o forte de Santo Alberto na Ilha; o porto entre os dois nunca foi acabado.",
-        "Rocha cortada em blocos junto ao forte: pergunta feita aos seguidores a 29/11/2026, resposta por confirmar."
-      ],
-      "publicacoes": [
-        {
-          "data": "2026-11-29",
-          "tipo": "carrossel + reel + post-inquérito",
-          "titulo": "Forte do Pessegueiro"
-        }
-      ]
-    },
-    {
-      "id": "praia-dos-aivados",
-      "nome": "Praia dos Aivados (vista norte)",
-      "localidade": "a sul de Porto Covo (Odemira, segundo o OpenStreetMap)",
-      "coordenadas": [
-        37.8099571,
-        -8.7956516
-      ],
-      "onde_fica": "A sul da Ilha do Pessegueiro, no Trilho dos Pescadores entre Porto Covo e Vila Nova de Milfontes.",
-      "notas": [
-        "Material do António de 13/12/2026: pôr do sol com lua, rocha escura e poças de maré.",
-        "Pin do Google por ler; posição do OpenStreetMap."
-      ],
-      "mapa": "post-mapa-aivados.jpg",
-      "arquivo": "arquivo/praia-dos-aivados-2026-12-13/",
-      "publicacoes": [
-        {
-          "data": "2027-02-13",
-          "tipo": "carrossel + mapa",
-          "titulo": "Praia dos Aivados"
-        },
-        {
-          "data": "2027-02-15",
-          "tipo": "reel",
-          "titulo": "Praia dos Aivados"
-        }
-      ]
-    },
-    {
-      "id": "praia-de-almograve",
-      "nome": "Praia de Almograve",
-      "localidade": "Longueira/Almograve, Odemira",
-      "coordenadas": [
-        37.6520474,
-        -8.8022301
-      ],
-      "onde_fica": "A sul de Vila Nova de Milfontes, no Trilho dos Pescadores.",
-      "notas": [
-        "Placa «Mar Limpo» (14/7/1991): lembra o acidente do navio-tanque Marão no porto de Sines, a 14/7/1989, e quem limpou a costa; Almograve foi a zona mais atingida (texto da placa).",
-        "Material do António de 21/12/2026. Pin do Google por ler; posição do OpenStreetMap."
-      ],
-      "mapa": "post-mapa-almograve.jpg",
-      "arquivo": "arquivo/praia-de-almograve-2026-12-21/",
-      "publicacoes": [
-        {
-          "tipo": "carrossel + mapa",
-          "titulo": "Praia de Almograve"
-        },
-        {
-          "tipo": "reel",
-          "titulo": "Praia de Almograve"
-        }
-      ]
+     "data": "2027-02-11",
+     "tipo": "carrossel",
+     "titulo": "Entrada norte"
     }
-  ],
-  "estilo": [
-    "Filtro suave para equilibrar as fotos (sombras levantadas, brancos seguros), pedido do António a 11/12/2026.",
-    "Cada série de praia leva um cartão «Onde fica» com mapa OpenStreetMap (crédito © OpenStreetMap).",
-    "Fotos de sítios por identificar: usar em posts poéticos sobre Porto Covo, intercalados nos dias livres ou quando não houver mais nada (António, 11/12/2026).",
-    "Passadiços, escadas e caminhos: título «Caminhos», textos mais filosóficos ligados ao Trilho dos Pescadores, ao parque natural, à natureza e à beleza (António, 11/12/2026).",
-    "O farol/farolim da vila chama-se nas publicações «Farol de Porto Covo» (António, 11/12/2026).",
-    "Misturar os temas: nunca uma série toda seguida do mesmo sítio; alternar farol, praia, campo, receita, caminhos (António, 11/12/2026). Os ficheiros mantêm a data original no nome.",
-    "Nunca repetir fotos: cada foto entra numa só peça, e fotos quase iguais (mesmo enquadramento) contam como a mesma; reels de um sítio não reutilizam fotos do carrossel (António, 11/12/2026).",
-    "O Instagram @lugardeportocovo deixou de existir (António, 11/12/2026): usar só @casasdailha.portocovo nas legendas e no cartão final dos reels.",
-    "SEO (António, 11/12/2026): todas as legendas levam «Trilho dos Pescadores», «Fishermen's Trail», «Alentejo» e «Porto Covo» (linha 📍 + hashtags), para captar quem anda a fazer o trilho.",
-    "REGRA (António, 12/12/2026): na mesma peça nunca entram duas imagens muito parecidas; fica só uma, e entre as parecidas escolhe-se sempre a que tem mais mar.",
-    "Música: piano instrumental motivacional do Pixabay (pesquisa «uplifting piano») em todos os reels e stories, a ir mudando de faixa de publicação para publicação (António, 13/12/2026). Rotação: Travel Piano (leberch), Uplifting Piano (AlexGrohl), Uplifting Piano (PaulYudin, duas faixas), Piano Uplift (leberch), Inspirational Piano (AtlasAudio). Os vídeos da Casa Marginal ficam com o som original.",
-    "Stories: o rodapé diz @CASASDAILHA.PORTOCOVO (corrigido a 13/12/2026 em todas as stories por sair).",
-    "Nunca pôr seguidos dois posts ou dois reels iguais ou parecidos sobre o mesmo tema: dá monotonia ao perfil (António, 20/12/2026). Na agenda, alternar sempre praia / caminho / farol / receita / casas / Lab, e deixar várias publicações de intervalo entre duas do mesmo lugar. Ao acrescentar material novo, encaixá-lo entre temas diferentes em vez de o pôr no fim."
-  ],
-  "receitas": [
+   ]
+  },
+  {
+   "id": "praia-do-cerro-da-aguia",
+   "nome": "Praia do Cerro da Águia",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.8624536,
+    -8.7938186
+   ],
+   "onde_fica": "A norte de Porto Covo, depois da Praia da Cerca Nova (posição do OpenStreetMap; pin do António por ler).",
+   "notas": [
+    "Praia com entrada por escada de madeira nova; placa «Queda de blocos» no topo; areia abrigada entre falésias; rochas em lâminas com água transparente; vê-se Sines para norte.",
+    "Ao lado há uma enseada pequena fechada entre falésias que só se alcança com a maré vazia: «é segredo» (António, 12/12/2026). Publicar sem mapa e sem indicações de acesso."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-do-cerro-da-aguia-2026-12-12/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-cerro-da-aguia.jpg",
+   "publicacoes": [
     {
-      "data": "2026-12-27",
-      "titulo": "Pizza de massa mãe"
+     "data": "2027-01-29",
+     "tipo": "carrossel + mapa",
+     "titulo": "A entrada"
     },
     {
-      "data": "2027-01-01",
-      "titulo": "Sopa de tomate à alentejana"
+     "data": "2027-02-03",
+     "tipo": "reel",
+     "titulo": "A entrada"
     },
     {
-      "data": "2027-01-07",
-      "titulo": "Berbigão com alho e coentros"
+     "data": "2027-02-05",
+     "tipo": "post",
+     "titulo": "É segredo"
     },
     {
-      "data": "2027-01-19",
-      "titulo": "Bruschetta à algarvia"
+     "data": "2027-02-07",
+     "tipo": "reel",
+     "titulo": "As rochas"
     }
-  ]
+   ]
+  },
+  {
+   "id": "praia-da-cerca-nova",
+   "nome": "Praia da Cerca Nova",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.859485,
+    -8.79397
+   ],
+   "onde_fica": "A norte da vila, logo depois da Praia Grande.",
+   "notas": [
+    "Areal largo com rochedos; passadiço novo de madeira por cima da falésia (placa «Arribas instáveis»); vê-se o farol para sul."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-da-cerca-nova-2026-12-12/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-cerca-nova.jpg",
+   "publicacoes": [
+    {
+     "data": "2027-01-27",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia da Cerca Nova"
+    },
+    {
+     "data": "2027-02-01",
+     "tipo": "reel",
+     "titulo": "Praia da Cerca Nova"
+    }
+   ]
+  },
+  {
+   "id": "praia-grande",
+   "nome": "Praia Grande",
+   "localidade": "Porto Covo, Sines",
+   "lat": 37.8572224,
+   "lon": -8.7936149,
+   "fonte_coordenadas": "OpenStreetMap",
+   "onde_fica": "Logo a norte da vila de Porto Covo. As letras «Porto ❤ Covo» estão no parque de estacionamento da praia (indicação do António).",
+   "notas": [
+    "Banco branco no alto da falésia, ao fim de um caminho de terra (pelas imagens; confirmar localização exata com o António).",
+    "Navios ao largo, a caminho do porto de Sines, visíveis da praia."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-grande-2026-12-11/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-praia-grande.jpg",
+   "publicacoes": [
+    {
+     "data": "2026-12-21",
+     "tipo": "carrossel",
+     "titulo": "Praia Grande"
+    },
+    {
+     "data": "2026-12-28",
+     "tipo": "reel",
+     "titulo": "Praia Grande"
+    },
+    {
+     "data": "2027-01-06",
+     "tipo": "post",
+     "titulo": "O banco branco"
+    },
+    {
+     "data": "2027-01-16",
+     "tipo": "reel",
+     "titulo": "O banco"
+    },
+    {
+     "data": "2027-01-20",
+     "tipo": "post",
+     "titulo": "Letras Porto Covo"
+    }
+   ]
+  },
+  {
+   "id": "praia-do-espingardeiro",
+   "nome": "Praia do Espingardeiro",
+   "localidade": "Porto Covo, Sines",
+   "lat": 37.8550566,
+   "lon": -8.7938456,
+   "fonte_coordenadas": "OpenStreetMap; pino do António em 37.854936, -8.793947 (https://maps.app.goo.gl/mcpBKde8VBbkGbSD7)",
+   "onde_fica": "Entre a vila de Porto Covo e a Praia Grande.",
+   "notas": [
+    "Enseada de rocha escura em camadas e areia clara, por baixo da falésia; vê-se bem de cima (fotos e vídeos do António, 11/12/2026, confirmados por ele como sendo desta praia).",
+    "Do lado norte vê-se ao longe o banco branco da falésia e, ao fundo, Sines."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-do-espingardeiro-2026-12-11/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-espingardeiro.jpg",
+   "publicacoes": [
+    {
+     "data": "2026-12-26",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia do Espingardeiro"
+    },
+    {
+     "data": "2027-01-04",
+     "tipo": "reel",
+     "titulo": "Praia do Espingardeiro"
+    },
+    {
+     "data": "2027-01-13",
+     "tipo": "post",
+     "titulo": "Contraluz"
+    }
+   ]
+  },
+  {
+   "id": "praia-sem-nome",
+   "nome": "Praia sem nome",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.853113,
+    -8.795031
+   ],
+   "onde_fica": "Na falésia, entre a vila de Porto Covo e a Praia do Espingardeiro.",
+   "notas": [
+    "Sem nome e sem acesso (palavras do António, 11/12/2026). Só se chega em marés grandes, pela praia do lado, a Praia dos Banhos (nome dado pelo António; no OpenStreetMap «Praia do Banho»).",
+    "Vê-se de cima, do caminho da falésia: enseada de areia clara, rochedos de pé, um marco de madeira no topo; Sines ao fundo.",
+    "Nas publicações não se indica forma de descer."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-sem-nome-2026-12-11/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-sem-nome.jpg",
+   "publicacoes": [
+    {
+     "data": "2026-12-30",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia sem nome"
+    },
+    {
+     "data": "2027-01-09",
+     "tipo": "reel",
+     "titulo": "Praia sem nome"
+    },
+    {
+     "data": "2027-01-18",
+     "tipo": "post",
+     "titulo": "O marco"
+    }
+   ]
+  },
+  {
+   "id": "praia-dos-banhos",
+   "nome": "Praia dos Banhos",
+   "localidade": "Porto Covo, Sines",
+   "onde_fica": "Logo a sul da praia sem nome, antes da Praia da Gaivota e do farolim (posição pelo OpenStreetMap, que escreve «Praia do Banho»; o pin do António para esta praia ficou por ler).",
+   "notas": [
+    "Lote de 18 fotos e 2 vídeos enviado a 11/12/2026 com a legenda «praia dos banhos»: inclui farolim, banco branco, escadarias e rochedos. Por confirmar que fotos são de que sítio.",
+    "Costa da vila de norte para sul (OpenStreetMap): Praia Grande, Espingardeiro, praia sem nome, Praia do Banho, Praia da Gaivota, farolim, Praia Pequena, Praia dos Buizinhos."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-dos-banhos-2026-12-11/",
+   "publicacoes": [
+    {
+     "data": "2026-12-24",
+     "tipo": "post poético",
+     "titulo": "gaivotas"
+    },
+    {
+     "data": "2026-12-27",
+     "tipo": "post poético",
+     "titulo": "vedacao"
+    },
+    {
+     "data": "2026-12-31",
+     "tipo": "post poético",
+     "titulo": "escadaria"
+    },
+    {
+     "data": "2027-01-03",
+     "tipo": "post poético",
+     "titulo": "turquesa"
+    },
+    {
+     "data": "2027-01-07",
+     "tipo": "post poético",
+     "titulo": "praia"
+    },
+    {
+     "data": "2027-01-10",
+     "tipo": "post poético",
+     "titulo": "escada"
+    }
+   ]
+  },
+  {
+   "id": "farol-de-porto-covo",
+   "nome": "Farol de Porto Covo",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.852035,
+    -8.797424
+   ],
+   "onde_fica": "Na ponta da falésia, a dois passos da vila, a sul da Praia dos Banhos.",
+   "notas": [
+    "Pequeno farol às riscas vermelhas e brancas; o António pediu que se chame «Farol de Porto Covo» (11/12/2026).",
+    "Vê-se a Ilha do Pessegueiro para sul; dunas e chorões à volta; ponto de paragem de quem passeia na falésia.",
+    "Bom ponto de vista: a falésia em frente, do outro lado da enseada, com a rebentação por baixo do farol."
+   ],
+   "arquivo": "lugar-media/arquivo/farol-de-porto-covo-2026-12-11/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-farol.jpg",
+   "publicacoes": [
+    {
+     "data": "2026-12-23",
+     "tipo": "carrossel + mapa",
+     "titulo": "Farol de Porto Covo"
+    },
+    {
+     "data": "2027-01-02",
+     "tipo": "reel",
+     "titulo": "Farol de Porto Covo"
+    },
+    {
+     "data": "2027-01-11",
+     "tipo": "post",
+     "titulo": "Ficar"
+    },
+    {
+     "data": "2027-01-17",
+     "tipo": "post",
+     "titulo": "A falésia aguenta"
+    },
+    {
+     "data": "2027-01-22",
+     "tipo": "reel",
+     "titulo": "O farol, de longe"
+    }
+   ]
+  },
+  {
+   "id": "praia-dos-buizinhos",
+   "nome": "Praia dos Buizinhos",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.8496749,
+    -8.7955809
+   ],
+   "onde_fica": "No fim da vila, a caminho do porto de pesca; desce-se por uma escada de madeira.",
+   "notas": [
+    "Placa de azulejo no local: «Porque nas suas areias existem muitos búzios com os quais se fazem peças de artesanato».",
+    "Enseada pequena de areia entre falésias; para sul vê-se a Ilha do Pessegueiro."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-dos-buizinhos-2026-12-11/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-buizinhos.jpg",
+   "publicacoes": [
+    {
+     "data": "2027-01-14",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia dos Buizinhos"
+    },
+    {
+     "data": "2027-01-24",
+     "tipo": "post Caminhos",
+     "titulo": "A escada"
+    }
+   ]
+  },
+  {
+   "id": "passadico-trilho-sul",
+   "nome": "Passadiço do Trilho dos Pescadores (sul de Porto Covo)",
+   "localidade": "Porto Covo, Sines",
+   "onde_fica": "Início do trilho depois de Porto Covo, antes de chegar à Ilha do Pessegueiro (António, 11/12/2026).",
+   "notas": [
+    "Passadiço de madeira sobre as dunas, com miradouro de corrimão no fim e a Ilha do Pessegueiro em frente.",
+    "Placa «Proteção Costeira»: obra de reposição do ambiente natural e proteção dos sistemas dunares e arribas do Sudoeste Alentejano e Costa Vicentina (troço Porto Covo Sul), cofinanciada pela União Europeia.",
+    "Pegadas no trilho: «seguir as pegadas, no meio do nada com tudo à volta» (António, 11/12/2026). Arquivo em lugar-media/arquivo/pegadas-no-trilho-2026-12-11/."
+   ],
+   "arquivo": "lugar-media/arquivo/trilho-passadico-sul-2026-12-11/",
+   "publicacoes": [
+    {
+     "data": "2027-01-21",
+     "tipo": "reel Caminhos",
+     "titulo": "O passadiço"
+    },
+    {
+     "data": "2027-01-26",
+     "tipo": "post Caminhos",
+     "titulo": "Não deixar marca"
+    },
+    {
+     "data": "2027-01-30",
+     "tipo": "carrossel",
+     "titulo": "Pegadas"
+    }
+   ]
+  },
+  {
+   "id": "praia-da-engardaceira",
+   "nome": "Praia da Engardaceira",
+   "localidade": "Porto Covo, Sines",
+   "coordenadas": [
+    37.846413,
+    -8.792951
+   ],
+   "onde_fica": "A sul da vila, depois do porto de pesca, a caminho da Ilha do Pessegueiro; o passadiço do trilho passa por cima.",
+   "notas": [
+    "Nome por confirmar: o António escreveu «engraçadeira»; o OpenStreetMap regista «Engardaceira» neste ponto.",
+    "Enseada abrigada de areia e seixo, falésia dourada, água muito clara."
+   ],
+   "arquivo": "lugar-media/arquivo/praia-da-engardaceira-2026-12-11/",
+   "mapa": "lugar-media/arquivo/roteiro/post-mapa-engardaceira.jpg",
+   "publicacoes": [
+    {
+     "data": "2027-01-23",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia da Engardaceira"
+    },
+    {
+     "data": "2027-01-28",
+     "tipo": "reel",
+     "titulo": "Praia da Engardaceira"
+    }
+   ]
+  },
+  {
+   "id": "recantos-trilho-pessegueiro",
+   "nome": "Cantos e recantos do Trilho dos Pescadores",
+   "localidade": "Porto Covo, Sines",
+   "onde_fica": "Bem próximo da praia da Ilha do Pessegueiro (António, 12/12/2026); pin por ler.",
+   "notas": [
+    "Fenda estreita na rocha escura por onde o mar entra em espuma."
+   ],
+   "arquivo": "lugar-media/arquivo/recantos-trilho-pessegueiro-2026-12-12/",
+   "publicacoes": [
+    {
+     "data": "2027-01-25",
+     "tipo": "reel",
+     "titulo": "Cantos e recantos"
+    }
+   ]
+  },
+  {
+   "id": "forte-do-pessegueiro",
+   "nome": "Forte da Ilha do Pessegueiro (forte de terra)",
+   "localidade": "Porto Covo, Sines",
+   "onde_fica": "A 5 minutos das Casas da Ilha, em frente à Ilha do Pessegueiro.",
+   "notas": [
+    "Construção iniciada em 1588, projeto de Filippo Terzi; em 1590 começa o forte de Santo Alberto na Ilha; o porto entre os dois nunca foi acabado.",
+    "Rocha cortada em blocos junto ao forte: pergunta feita aos seguidores a 29/11/2026, resposta por confirmar."
+   ],
+   "publicacoes": [
+    {
+     "data": "2026-11-29",
+     "tipo": "carrossel + reel + post-inquérito",
+     "titulo": "Forte do Pessegueiro"
+    }
+   ]
+  },
+  {
+   "id": "praia-dos-aivados",
+   "nome": "Praia dos Aivados (vista norte)",
+   "localidade": "a sul de Porto Covo (Odemira, segundo o OpenStreetMap)",
+   "coordenadas": [
+    37.8099571,
+    -8.7956516
+   ],
+   "onde_fica": "A sul da Ilha do Pessegueiro, no Trilho dos Pescadores entre Porto Covo e Vila Nova de Milfontes.",
+   "notas": [
+    "Material do António de 13/12/2026: pôr do sol com lua, rocha escura e poças de maré.",
+    "Pin do Google por ler; posição do OpenStreetMap."
+   ],
+   "mapa": "post-mapa-aivados.jpg",
+   "arquivo": "arquivo/praia-dos-aivados-2026-12-13/",
+   "publicacoes": [
+    {
+     "data": "2027-02-13",
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia dos Aivados"
+    },
+    {
+     "data": "2027-02-15",
+     "tipo": "reel",
+     "titulo": "Praia dos Aivados"
+    }
+   ]
+  },
+  {
+   "id": "praia-de-almograve",
+   "nome": "Praia de Almograve",
+   "localidade": "Longueira/Almograve, Odemira",
+   "coordenadas": [
+    37.6520474,
+    -8.8022301
+   ],
+   "onde_fica": "A sul de Vila Nova de Milfontes, no Trilho dos Pescadores.",
+   "notas": [
+    "Placa «Mar Limpo» (14/7/1991): lembra o acidente do navio-tanque Marão no porto de Sines, a 14/7/1989, e quem limpou a costa; Almograve foi a zona mais atingida (texto da placa).",
+    "Material do António de 21/12/2026. Pin do Google por ler; posição do OpenStreetMap."
+   ],
+   "mapa": "post-mapa-almograve.jpg",
+   "arquivo": "arquivo/praia-de-almograve-2026-12-21/",
+   "publicacoes": [
+    {
+     "tipo": "carrossel + mapa",
+     "titulo": "Praia de Almograve"
+    },
+    {
+     "tipo": "reel",
+     "titulo": "Praia de Almograve"
+    }
+   ]
+  },
+  {
+   "nome": "Do Forte do Pessegueiro aos Aivados",
+   "tipo": "troço do Trilho dos Pescadores",
+   "onde": "a sul de Porto Covo, entre o Forte do Pessegueiro e o princípio da Praia dos Aivados",
+   "coordenadas_aproximadas": [
+    37.8205,
+    -8.7958
+   ],
+   "pin": "https://maps.apple/p/bQgwYNnrqPuTC1",
+   "data": "2026-12-26",
+   "notas": "Fim da tarde: Ilha do Pessegueiro vista do lado sul, chorão vermelho, costa dourada, sol sobre o mar.",
+   "arquivo": "arquivo/forte-aos-aivados-2026-12-26",
+   "publicacoes": [
+    "2026-12-31 reel",
+    "2027-01-04 carrossel com mapa",
+    "2027-01-12 reel"
+   ],
+   "id": "forte-aos-aivados"
+  }
+ ],
+ "estilo": [
+  "Filtro suave para equilibrar as fotos (sombras levantadas, brancos seguros), pedido do António a 11/12/2026.",
+  "Cada série de praia leva um cartão «Onde fica» com mapa OpenStreetMap (crédito © OpenStreetMap).",
+  "Fotos de sítios por identificar: usar em posts poéticos sobre Porto Covo, intercalados nos dias livres ou quando não houver mais nada (António, 11/12/2026).",
+  "Passadiços, escadas e caminhos: título «Caminhos», textos mais filosóficos ligados ao Trilho dos Pescadores, ao parque natural, à natureza e à beleza (António, 11/12/2026).",
+  "O farol/farolim da vila chama-se nas publicações «Farol de Porto Covo» (António, 11/12/2026).",
+  "Misturar os temas: nunca uma série toda seguida do mesmo sítio; alternar farol, praia, campo, receita, caminhos (António, 11/12/2026). Os ficheiros mantêm a data original no nome.",
+  "Nunca repetir fotos: cada foto entra numa só peça, e fotos quase iguais (mesmo enquadramento) contam como a mesma; reels de um sítio não reutilizam fotos do carrossel (António, 11/12/2026).",
+  "O Instagram @lugardeportocovo deixou de existir (António, 11/12/2026): usar só @casasdailha.portocovo nas legendas e no cartão final dos reels.",
+  "SEO (António, 11/12/2026): todas as legendas levam «Trilho dos Pescadores», «Fishermen's Trail», «Alentejo» e «Porto Covo» (linha 📍 + hashtags), para captar quem anda a fazer o trilho.",
+  "REGRA (António, 12/12/2026): na mesma peça nunca entram duas imagens muito parecidas; fica só uma, e entre as parecidas escolhe-se sempre a que tem mais mar.",
+  "Música: piano instrumental motivacional do Pixabay (pesquisa «uplifting piano») em todos os reels e stories, a ir mudando de faixa de publicação para publicação (António, 13/12/2026). Rotação: Travel Piano (leberch), Uplifting Piano (AlexGrohl), Uplifting Piano (PaulYudin, duas faixas), Piano Uplift (leberch), Inspirational Piano (AtlasAudio). Os vídeos da Casa Marginal ficam com o som original.",
+  "Stories: o rodapé diz @CASASDAILHA.PORTOCOVO (corrigido a 13/12/2026 em todas as stories por sair).",
+  "Nunca pôr seguidos dois posts ou dois reels iguais ou parecidos sobre o mesmo tema: dá monotonia ao perfil (António, 20/12/2026). Na agenda, alternar sempre praia / caminho / farol / receita / casas / Lab, e deixar várias publicações de intervalo entre duas do mesmo lugar. Ao acrescentar material novo, encaixá-lo entre temas diferentes em vez de o pôr no fim."
+ ],
+ "receitas": [
+  {
+   "data": "2026-12-27",
+   "titulo": "Pizza de massa mãe"
+  },
+  {
+   "data": "2027-01-01",
+   "titulo": "Sopa de tomate à alentejana"
+  },
+  {
+   "data": "2027-01-07",
+   "titulo": "Berbigão com alho e coentros"
+  },
+  {
+   "data": "2027-01-19",
+   "titulo": "Bruschetta à algarvia"
+  }
+ ]
 }
